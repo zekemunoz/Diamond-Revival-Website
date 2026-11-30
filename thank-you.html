@@ -126,12 +126,23 @@ p.lead{color:var(--silver);font-size:1.08rem;margin-bottom:30px}
     document.getElementById('tyBack').href = '/protection.html';
   }
 
+  // Different wording for the fleet / dealership demo form
+  if (form === 'fleet') {
+    document.title = 'Demo Day Requested | Diamond Revival';
+    document.getElementById('tyTitle').innerHTML = 'Demo day <span>requested!</span>';
+    document.getElementById('tyLead').textContent = "Thanks for reaching out. I'll contact you within a day to set up your free demo.";
+    document.getElementById('tySteps').innerHTML =
+      '<li><b>I reach out</b> to pick a day for your free demo.</li>' +
+      '<li><b>I detail 2–3 of your vehicles</b> on your lot, free.</li>' +
+      '<li><b>You get a flat per-vehicle quote</b> based on your volume.</li>';
+    document.getElementById('tyBack').href = '/fleet.html';
+  }
+
   // Fire the Lead event ONLY when someone arrives straight from a form.
   // Then strip "?form=..." from the address bar so a refresh doesn't count a second lead.
-  if (form === 'booking' || form === 'inspection') {
-    fbq('track', 'Lead', {
-      content_name: form === 'inspection' ? 'Ceramic Coating Inspection' : 'Detail Booking'
-    });
+  var leadNames = { booking: 'Detail Booking', inspection: 'Ceramic Coating Inspection', fleet: 'Fleet Demo Day' };
+  if (leadNames[form]) {
+    fbq('track', 'Lead', { content_name: leadNames[form] });
     history.replaceState(null, '', window.location.pathname);
   }
 })();
