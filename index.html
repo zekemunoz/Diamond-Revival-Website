@@ -237,18 +237,25 @@ header.scrolled{background:rgba(7,14,26,.82);backdrop-filter:blur(16px);border-b
 .offer-opts span{background:rgba(255,255,255,.05);border:1px solid var(--line);padding:9px 16px;border-radius:999px;font-size:.85rem;font-family:'Sora';font-weight:500}
 
 /* ---------- gallery ---------- */
-.ba{max-width:760px;margin:0 auto 30px;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);position:relative;aspect-ratio:16/10;user-select:none;touch-action:none}
+.ba{max-width:760px;margin:0 auto 14px;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);position:relative;aspect-ratio:4/3;user-select:none;touch-action:none;cursor:ew-resize;background:var(--navy)}
+.ba img.layer{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.ba-cap{max-width:760px;margin:0 auto 34px;text-align:center;color:var(--silver-2);font-size:.85rem}
 .ba .layer{position:absolute;inset:0;display:grid;place-items:center;font-family:'Sora';font-weight:700;color:rgba(255,255,255,.5)}
 .ba .before{background:linear-gradient(135deg,#1a2436,#0c1626)}
 .ba .after{background:linear-gradient(135deg,#10324d,#0d2238);clip-path:inset(0 0 0 50%);}
 .ba .badge{position:absolute;top:14px;padding:5px 12px;border-radius:999px;font-family:'Sora';font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .ba .badge.b1{left:14px;background:rgba(0,0,0,.5);color:var(--silver)}
 .ba .badge.b2{right:14px;background:var(--gem);color:#08203a}
-.ba .handle{position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--gem);transform:translateX(-50%);cursor:ew-resize}
+.ba .handle{position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--gem);transform:translateX(-50%);cursor:ew-resize;z-index:2}
+.ba .badge{z-index:2}
 .ba .handle::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:var(--gem);color:#08203a;display:grid;place-items:center;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.5)}
 .gal-grid{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
 @media(min-width:760px){.gal-grid{grid-template-columns:repeat(4,1fr)}}
-.gal-tile{aspect-ratio:1;border-radius:14px;border:1px dashed var(--line);background:linear-gradient(135deg,var(--navy-card),var(--navy));display:grid;place-items:center;color:var(--silver-2);text-align:center;font-size:.78rem;padding:12px;gap:8px}
+.gal-photo{position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;border:1px solid var(--line);margin:0}
+.gal-photo img{width:100%;height:100%;object-fit:cover}
+.gal-photo figcaption{position:absolute;top:10px;left:10px;padding:4px 11px;border-radius:999px;font-family:'Sora';font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.55);color:var(--silver)}
+.gal-photo.after figcaption{background:var(--gem);color:#08203a}
+.gal-tile{aspect-ratio:3/4;border-radius:14px;border:1px dashed var(--line);background:linear-gradient(135deg,var(--navy-card),var(--navy));display:grid;place-items:center;color:var(--silver-2);text-align:center;font-size:.78rem;padding:12px;gap:8px}
 .gal-tile svg{width:26px;height:26px;opacity:.5}
 
 /* ---------- memberships ---------- */
@@ -268,13 +275,24 @@ header.scrolled{background:rgba(7,14,26,.82);backdrop-filter:blur(16px);border-b
 .rev-grid{display:grid;gap:18px;grid-template-columns:1fr}
 @media(min-width:760px){.rev-grid{grid-template-columns:repeat(3,1fr)}}
 .rev-card{background:linear-gradient(180deg,var(--navy-card),var(--navy));border:1px solid var(--line);border-radius:var(--radius);padding:26px}
-.stars{color:#FFD36B;letter-spacing:2px;margin-bottom:12px;font-size:.95rem}
-.rev-card p{font-size:.95rem;color:var(--platinum);margin-bottom:16px}
-.rev-who{display:flex;align-items:center;gap:11px}
-.rev-who .av{width:38px;height:38px;border-radius:50%;background:var(--gem);display:grid;place-items:center;color:#08203a;font-family:'Sora';font-weight:700}
-.rev-who b{display:block;font-size:.88rem}
-.rev-who span{font-size:.78rem;color:var(--silver-2)}
-.rev-actions{display:flex;flex-wrap:wrap;gap:13px;justify-content:center;margin-top:34px}
+.rev-actions{display:flex;flex-wrap:wrap;gap:13px;justify-content:center;margin-top:30px}
+.rev-empty{max-width:640px;margin:0 auto;text-align:center;background:linear-gradient(180deg,var(--navy-card),var(--navy));border:1px solid var(--line);border-radius:var(--radius);padding:40px 28px}
+.rev-empty .stars-outline{display:flex;gap:6px;justify-content:center;margin-bottom:16px}
+.rev-empty .stars-outline svg{width:24px;height:24px;color:var(--silver-2)}
+.rev-empty h3{font-size:1.3rem;font-weight:600;margin-bottom:10px}
+.rev-empty p{color:var(--silver);font-size:.98rem}
+.need-grid{display:grid;gap:16px;grid-template-columns:1fr;max-width:860px;margin:0 auto}
+@media(min-width:700px){.need-grid{grid-template-columns:1fr 1fr}}
+.need-card{background:var(--navy-card);border:1px solid rgba(127,212,240,.35);border-radius:var(--radius);padding:26px 24px;display:flex;gap:16px;align-items:flex-start}
+.need-card .ic{width:48px;height:48px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(127,212,240,.1);border:1px solid rgba(127,212,240,.3)}
+.need-card .ic svg{width:24px;height:24px;color:var(--ice)}
+.need-card h3{font-size:1.08rem;font-weight:600;margin-bottom:6px}
+.need-card p{color:var(--silver);font-size:.92rem}
+.need-note{max-width:860px;margin:18px auto 0;text-align:center;color:var(--silver);font-size:.95rem}
+.need-note b{color:var(--platinum)}
+.check-line{display:flex;gap:10px;align-items:flex-start;font-size:.86rem;color:var(--silver);margin:2px 0 16px;cursor:pointer}
+.check-line input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:#7FD4F0}
+.nav-links a.nav-coat{color:var(--ice)}
 .rev-actions .btn{align-items:center}
 #google-reviews-widget:empty{display:none}
 #google-reviews-widget:not(:empty){margin-bottom:26px}
@@ -408,6 +426,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
       <a href="#services">Services</a>
       <a href="#pricing">Pricing</a>
       <a href="#quote">Instant Quote</a>
+      <a href="protection.html" class="nav-coat">Ceramic Coating</a>
       <a href="#gallery">Results</a>
       <a href="#memberships">Memberships</a>
       <a href="#contact">Contact</a>
@@ -420,6 +439,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
   <a href="#services">Services</a>
   <a href="#pricing">Pricing</a>
   <a href="#quote">Instant Quote</a>
+  <a href="protection.html">Ceramic Coating &amp; Paint Correction</a>
   <a href="#gallery">Results</a>
   <a href="#memberships">Memberships</a>
   <a href="#fleet">Fleet</a>
@@ -448,6 +468,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
       <div class="hero-meta">
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> 100% Satisfaction Guarantee</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> I Bring The Equipment</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.5S6 9.2 6 13.5a6 6 0 0 0 12 0c0-4.3-6-11-6-11Z"/></svg> You Provide Water &amp; Power</span>
       </div>
     </div>
   </div>
@@ -525,7 +546,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
     <div class="price-pane active" id="pane-ext">
       <div class="price-card glint reveal">
         <h3>Quick Shine Exterior</h3>
-        <div class="amt">$45</div>
+        <div class="amt">$95</div>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Hand wash</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Wheel &amp; tire cleaning</li>
@@ -536,9 +557,9 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
         <a href="#quote" class="btn btn-ghost">Get This Quote</a>
       </div>
       <div class="price-card feature glint reveal">
-        <span class="tag">Most Popular</span>
+        <span class="tag">Recommended</span>
         <h3>Diamond Exterior Detail</h3>
-        <div class="amt">$90</div>
+        <div class="amt">$145</div>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Everything in Quick Shine</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Bug removal</li>
@@ -566,7 +587,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
     <div class="price-pane" id="pane-int">
       <div class="price-card glint reveal">
         <h3>Interior Refresh</h3>
-        <div class="amt">$63</div>
+        <div class="amt">$110</div>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Full vacuum</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Dashboard wipe down</li>
@@ -579,7 +600,9 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
       <div class="price-card feature glint reveal">
         <span class="tag">Deep Clean</span>
         <h3>Diamond Interior Detail</h3>
-        <div class="amt">$108</div>
+        <div class="from">Starting at</div>
+        <div class="amt">$155</div>
+        <div class="vehrow"><span>Sedan $155</span><span>SUV $195</span><span>Truck $210</span></div>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Deep vacuum</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Carpet shampoo</li>
@@ -592,7 +615,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
       <div class="price-card glint reveal">
         <h3>Tough Jobs Welcome</h3>
         <div class="from">Add-ons available</div>
-        <div class="amt">+<small> from $15</small></div>
+        <div class="amt">+<small> from $40</small></div>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Pet hair removal</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Food &amp; drink spills</li>
@@ -608,8 +631,8 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
       <div class="price-card glint reveal">
         <h3>Essential Full Detail</h3>
         <div class="from">Starting at</div>
-        <div class="amt">$135</div>
-        <div class="vehrow"><span>Sedan $135</span><span>SUV $150</span><span>Truck $160</span></div>
+        <div class="amt">$210</div>
+        <div class="vehrow"><span>Sedan $210</span><span>SUV $245</span><span>Truck $270</span></div>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Full interior refresh</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Exterior wash</li>
@@ -623,8 +646,8 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
         <span class="tag">Best Value</span>
         <h3>Diamond Revival Full Detail</h3>
         <div class="from">Starting at</div>
-        <div class="amt">$198</div>
-        <div class="vehrow"><span>Sedan $198</span><span>SUV $216</span><span>Truck $225</span></div>
+        <div class="amt">$295</div>
+        <div class="vehrow"><span>Sedan $295</span><span>SUV $365</span><span>Truck $375</span></div>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Deep interior detail</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Carpet &amp; seat cleaning</li>
@@ -646,7 +669,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
         <a href="#fleet" class="btn btn-ghost">See Fleet Options</a>
       </div>
     </div>
-    <p class="price-note">Prices may vary with vehicle condition and size. Add a $20 travel fee for Arlington and outer areas. Your exact total is confirmed before work starts.</p>
+    <p class="price-note">Prices may vary with vehicle condition and size. Add a $20 travel fee for Arlington and outer areas. Your exact total is confirmed before work starts.<br><b style="color:var(--platinum)">Every mobile service requires access to your outdoor water spigot and an electrical outlet.</b></p>
   </div>
 </section>
 
@@ -665,20 +688,20 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
           <div class="chips" data-group="vehicle">
             <div class="chip sel" data-val="coupe" data-f="0.95">Coupe</div>
             <div class="chip" data-val="sedan" data-f="1">Sedan</div>
-            <div class="chip" data-val="suv" data-f="1.12">SUV</div>
-            <div class="chip" data-val="truck" data-f="1.18">Truck</div>
-            <div class="chip" data-val="van" data-f="1.24">Van</div>
+            <div class="chip" data-val="suv" data-f="1.15">SUV</div>
+            <div class="chip" data-val="truck" data-f="1.29">Truck</div>
+            <div class="chip" data-val="van" data-f="1.29">Van</div>
           </div>
         </div>
         <div class="field">
           <label>Service</label>
           <div class="chips" data-group="service">
-            <div class="chip" data-val="quick-ext" data-base="45" data-int="0">Quick Shine Exterior</div>
-            <div class="chip" data-val="diamond-ext" data-base="90" data-int="0">Diamond Exterior</div>
-            <div class="chip" data-val="int-refresh" data-base="63" data-int="1">Interior Refresh</div>
-            <div class="chip" data-val="diamond-int" data-base="108" data-int="1">Diamond Interior</div>
-            <div class="chip sel" data-val="ess-full" data-base="135" data-int="1">Essential Full</div>
-            <div class="chip" data-val="diamond-full" data-base="198" data-int="1">Diamond Revival Full</div>
+            <div class="chip" data-val="quick-ext" data-base="95" data-int="0">Quick Shine Exterior</div>
+            <div class="chip" data-val="diamond-ext" data-base="145" data-int="0">Diamond Exterior</div>
+            <div class="chip" data-val="int-refresh" data-base="110" data-int="1">Interior Refresh</div>
+            <div class="chip" data-val="diamond-int" data-base="155" data-int="1">Diamond Interior</div>
+            <div class="chip sel" data-val="ess-full" data-base="210" data-int="1">Essential Full</div>
+            <div class="chip" data-val="diamond-full" data-base="295" data-int="1">Diamond Revival Full</div>
           </div>
         </div>
         <div class="field">
@@ -700,9 +723,9 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
         <div class="field">
           <label>Add-ons</label>
           <div class="toggles">
-            <div class="toggle" data-add="25"><span class="box"></span> Pet hair (+$25)</div>
-            <div class="toggle" data-add="15"><span class="box"></span> Food spills (+$15)</div>
-            <div class="toggle" data-add="30"><span class="box"></span> Heavy stains (+$30)</div>
+            <div class="toggle" data-add="40"><span class="box"></span> Pet hair (+$40)</div>
+            <div class="toggle" data-add="55"><span class="box"></span> Heavy dirt / spills (+$55)</div>
+            <div class="toggle" data-add="60"><span class="box"></span> Heavy stains (+$60)</div>
             <div class="toggle" data-add="20"><span class="box"></span> Travel/outer area (+$20)</div>
           </div>
         </div>
@@ -710,8 +733,8 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
 
       <div class="calc-result reveal">
         <div class="lbl">Your Estimate</div>
-        <div class="est" id="estOut">$135&ndash;$151</div>
-        <div class="estsub">Mobile service &bull; we come to you</div>
+        <div class="est" id="estOut">$200&ndash;$225</div>
+        <div class="estsub">Mobile service &bull; you provide water &amp; power</div>
         <div class="summary">
           <div>Service: <b id="sumSvc">Essential Full</b></div>
           <div>Vehicle: <b id="sumVeh">Coupe</b></div>
@@ -749,24 +772,24 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow">Proof Of Work</span>
-      <h2>Real results coming soon</h2>
-      <p>I'm building Diamond Revival one detail at a time. Check back soon for real before &amp; after results from vehicles right here in Fort Worth.</p>
+      <h2>Real results, real driveways</h2>
+      <p>Every photo here is a vehicle I actually worked on. Drag the slider to see the difference. More results are added as I finish them.</p>
     </div>
-    <!-- Replace the .before / .after layer backgrounds with real photos:
-         <img class="layer before" src="before.jpg" alt="Before detailing">
-         <img class="layer after"  src="after.jpg"  alt="After detailing"> -->
+    <!-- Photo files live next to index.html in the repo:
+         frontier-before.jpg, frontier-after.jpg, interior-before.jpg, interior-after.jpg -->
     <div class="ba reveal" id="ba">
-      <div class="layer before">REAL RESULTS COMING SOON</div>
-      <div class="layer after">CHECK BACK SOON</div>
+      <img class="layer before" src="frontier-before.jpg" alt="Nissan Frontier covered in foam before the wash" width="1170" height="877" loading="lazy" draggable="false">
+      <img class="layer after" src="frontier-after.jpg" alt="Nissan Frontier rinsed clean after the wash" width="1170" height="877" loading="lazy" draggable="false">
       <span class="badge b1">Before</span>
       <span class="badge b2">After</span>
       <div class="handle" id="baHandle"></div>
     </div>
+    <p class="ba-cap reveal">Nissan Frontier &middot; exterior wash &middot; drag to compare</p>
     <div class="gal-grid reveal">
-      <div class="gal-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>Interior</div>
-      <div class="gal-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>Exterior</div>
-      <div class="gal-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>Trucks</div>
-      <div class="gal-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>SUVs</div>
+      <figure class="gal-photo before"><img src="interior-before.jpg" alt="Dirty driver floor mat before interior detail" loading="lazy"><figcaption>Interior &middot; Before</figcaption></figure>
+      <figure class="gal-photo after"><img src="interior-after.jpg" alt="Clean driver floor area after interior detail" loading="lazy"><figcaption>Interior &middot; After</figcaption></figure>
+      <div class="gal-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>Coming soon</div>
+      <div class="gal-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>Coming soon</div>
     </div>
   </div>
 </section>
@@ -791,7 +814,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
         <a href="#book" class="btn btn-ghost">Choose Silver</a>
       </div>
       <div class="price-card feature glint reveal">
-        <span class="tag">Most Popular</span>
+        <span class="tag">Best Value</span>
         <h3>Gold</h3>
         <div class="amt">$79<small>/mo</small></div>
         <ul>
@@ -847,36 +870,23 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
 <!-- ===== REVIEWS ===== -->
 <section class="section" id="reviews">
   <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Your Car. Our Work.</span>
-      <h2>Earning your trust, one vehicle at a time</h2>
-      <p>We're a growing local detailing business focused on earning your trust one vehicle at a time. When you've had your detail, we'd be grateful if you left an honest review on Google.</p>
+    <div class="section-head reveal" style="margin-left:auto;margin-right:auto;text-align:center">
+      <span class="eyebrow">Customer Reviews</span>
+      <h2>What customers say</h2>
+      <p>Only real reviews from real Diamond Revival customers go here. No stock quotes, no made-up names.</p>
     </div>
 
-    <!-- ============================================================
-         GOOGLE REVIEWS WIDGET SLOT
-         When you have real reviews and get an Elfsight / Trustindex /
-         EmbedSocial widget, paste its embed code INSIDE the div below.
-         Until then, the honest placeholder card underneath stays up.
-         ============================================================ -->
-    <div id="google-reviews-widget" class="reveal">
-      <!-- PASTE WIDGET EMBED CODE HERE WHEN YOU HAVE REAL REVIEWS -->
+    <!-- When you have real Google reviews and a widget (Elfsight / Trustindex /
+         EmbedSocial), paste its embed code inside this div and delete the
+         .rev-empty card below. -->
+    <div id="google-reviews-widget" class="reveal"></div>
+
+    <div class="rev-empty reveal">
+      <div class="stars-outline" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg></div>
+      <h3>Be one of our first reviews</h3>
+      <p>Diamond Revival is a new local business. Once you've had your detail, an honest Google review is the best way to help other drivers in Fort Worth find us.</p>
     </div>
 
-    <!-- Honest placeholder — no fabricated reviews. Remove this card once
-         real Google reviews are embedded in the widget slot above. -->
-    <div class="rev-grid">
-      <div class="rev-card glint reveal" style="grid-column:1/-1;text-align:center">
-        <p style="font-size:1.05rem">We're a growing local detailing business focused on earning your trust one vehicle at a time. Be one of our first reviews — book a detail, and if you love the result, share it on Google.</p>
-      </div>
-    </div>
-
-    <!-- ============================================================
-         REVIEW BUTTONS — replace the two "#" links below with:
-         1) Your Google profile/reviews link  (Read Our Reviews)
-         2) Your Google "leave a review" link  (Leave a Review)
-         Get both from your Google Business Profile once verified.
-         ============================================================ -->
     <div class="rev-actions reveal">
       <a href="https://g.page/r/CSnRi9ZOMav2EBI" target="_blank" rel="noopener" class="btn btn-ghost">
         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5c-.3 1.5-1.1 2.7-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8z"/><path fill="currentColor" d="M12 24c3.2 0 5.9-1.1 7.9-2.9l-3.9-3c-1.1.7-2.4 1.1-4 1.1-3.1 0-5.7-2.1-6.6-4.9H1.4v3.1C3.4 21.3 7.4 24 12 24z"/><path fill="currentColor" d="M5.4 14.3c-.2-.7-.4-1.5-.4-2.3s.1-1.6.4-2.3v-3.1H1.4C.5 8.1 0 9.9 0 12s.5 3.9 1.4 5.4l4-3.1z"/><path fill="currentColor" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4C17.9 1.2 15.2 0 12 0 7.4 0 3.4 2.7 1.4 6.6l4 3.1C6.3 6.9 8.9 4.8 12 4.8z"/></svg>
@@ -911,17 +921,22 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
 <!-- ===== WHAT YOU'LL NEED ===== -->
 <section class="section" id="whatyouneed">
   <div class="wrap">
-    <div class="section-head reveal" style="max-width:720px">
-      <span class="eyebrow">Simple Setup</span>
-      <h2>What you'll need</h2>
-      <p>Professional detailing without the shop price. I bring the equipment, products, and detailing expertise directly to your driveway — here's all I need on your end.</p>
+    <div class="section-head reveal" style="max-width:720px;margin-left:auto;margin-right:auto;text-align:center">
+      <span class="eyebrow">Required Before I Arrive</span>
+      <h2>You provide water &amp; power</h2>
+      <p>I bring the equipment, chemicals, towels and know-how. To do the job, I need two things from you.</p>
     </div>
-    <div class="stats reveal">
-      <div class="stat"><b>💧</b><span>Access to a standard outdoor water spigot</span></div>
-      <div class="stat"><b>⚡</b><span>Access to a standard electrical outlet</span></div>
-      <div class="stat"><b>🚗</b><span>Enough space to safely work around your vehicle</span></div>
+    <div class="need-grid">
+      <div class="need-card reveal">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.5S6 9.2 6 13.5a6 6 0 0 0 12 0c0-4.3-6-11-6-11Z"/></svg></span>
+        <div><h3>An outdoor water spigot</h3><p>A working faucet close enough to reach the vehicle with a hose.</p></div>
+      </div>
+      <div class="need-card reveal">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></svg></span>
+        <div><h3>A standard electrical outlet</h3><p>A regular 120V outlet within reach of an extension cord.</p></div>
+      </div>
     </div>
-    <p class="reveal" style="text-align:center;margin-top:22px;color:var(--silver);font-size:1.02rem">I bring the detailing equipment and products. You provide the water and power.</p>
+    <p class="need-note reveal"><b>No water or power, no detail.</b> If you live in an apartment or aren't sure, text me before booking at <a href="sms:+16822626169" style="color:var(--ice)">(682) 262-6169</a> and we'll figure it out.</p>
   </div>
 </section>
 
@@ -968,6 +983,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
         </div>
         <label>Service address</label><input name="address" placeholder="Where should we meet your vehicle?">
         <label>Notes (condition, pet hair, stains, etc.)</label><textarea name="notes" rows="3" placeholder="Tell us about the vehicle..."></textarea>
+        <label class="check-line"><input type="checkbox" name="water_and_power" value="Yes" required> I can provide access to an outdoor water spigot and an electrical outlet at the service address.</label>
         <button type="submit" class="btn btn-primary" style="width:100%">Request Appointment</button>
         <div class="form-msg" id="bookMsg">Got it! Your request is in — I'll text you shortly to confirm your time and price. For the fastest response, call or text <b>(682) 262-6169</b>.</div>
       </form>
@@ -988,6 +1004,10 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
         <div class="contact-row">
           <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
           <div><b>Hours</b><span>Mon–Sat 8am–7pm &bull; Sun by appt.</span></div>
+        </div>
+        <div class="contact-row">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.5S6 9.2 6 13.5a6 6 0 0 0 12 0c0-4.3-6-11-6-11Z"/></svg></span>
+          <div><b>You provide</b><span>Water spigot + electrical outlet</span></div>
         </div>
         <div class="area-map">
           <h4>Service area</h4>
@@ -1015,9 +1035,9 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
         </a>
         <p>Premium mobile detailing serving Fort Worth and surrounding Tarrant County. Bringing every vehicle back to life — right at your door.</p>
         <div class="foot-social">
-          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.instagram.com/diamondrevivaldetailing" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
           <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg></a>
-          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+          <a href="https://www.tiktok.com/@diamondrevivaldetailer" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
         </div>
       </div>
       <div class="foot-col">
@@ -1025,6 +1045,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
         <a href="#services">Exterior Detailing</a>
         <a href="#services">Interior Detailing</a>
         <a href="#pricing">Full Detail Packages</a>
+        <a href="protection.html">Ceramic Coating &amp; Paint Correction</a>
         <a href="#memberships">Memberships</a>
         <a href="#fleet">Fleet Detailing</a>
       </div>
@@ -1088,6 +1109,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
     <button data-q="area">Do you serve my area?</button>
     <button data-q="recommend">Which package?</button>
     <button data-q="book">How to book</button>
+    <button data-q="water">What do I provide?</button>
   </div>
   <div class="chat-input">
     <input id="chatInput" placeholder="Type a question..." aria-label="Type a question">
@@ -1122,7 +1144,7 @@ document.querySelectorAll('[data-jump]').forEach(b=>b.addEventListener('click',e
 }));
 
 /* ===== quote calculator ===== */
-const state={vehicleF:0.95,vehicleName:'Coupe',base:135,svcName:'Essential Full',isInterior:1,extF:0,intF:0,adds:0,addNames:[]};
+const state={vehicleF:0.95,vehicleName:'Coupe',base:210,svcName:'Essential Full',isInterior:1,extF:0,intF:0,adds:0,addNames:[]};
 function round5(n){return Math.round(n/5)*5}
 function recalc(){
   let p=state.base*state.vehicleF;
@@ -1180,12 +1202,10 @@ recalc();
     handle.style.left=pct+'%';
   }
   const start=()=>drag=true,end=()=>drag=false;
-  ba.addEventListener('mousedown',e=>{drag=true;set(e.clientX)});
-  addEventListener('mousemove',e=>{if(drag)set(e.clientX)});
-  addEventListener('mouseup',end);
-  ba.addEventListener('touchstart',e=>{drag=true;set(e.touches[0].clientX)},{passive:true});
-  ba.addEventListener('touchmove',e=>{if(drag)set(e.touches[0].clientX)},{passive:true});
-  addEventListener('touchend',end);
+  ba.addEventListener('pointerdown',e=>{drag=true;set(e.clientX)});
+  addEventListener('pointermove',e=>{if(drag)set(e.clientX)});
+  addEventListener('pointerup',end);
+  addEventListener('pointercancel',end);
 })();
 
 /* ===== booking form (Netlify-ready, graceful fallback) ===== */
@@ -1205,7 +1225,11 @@ bookForm.addEventListener('submit',e=>{
   const data=new FormData(bookForm);
   const body=new URLSearchParams(data).toString();
   fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body})
-    .then(()=>showThankYou())
+    .then(res=>{
+      if(!res.ok) throw new Error('Form not accepted');
+      /* success: go to the thank-you page, which fires the Meta Pixel "Lead" event */
+      window.location.href='/thank-you.html?form=booking';
+    })
     .catch(()=>{document.getElementById('bookMsg').style.display='block';document.getElementById('bookMsg').innerHTML='Couldn\'t send online right now — please call or text <b>(682) 262-6169</b> and I\'ll get you booked.';});
 });
 
@@ -1217,14 +1241,16 @@ function addBubble(t,who){const b=document.createElement('div');b.className='bub
 function botReply(q){
   q=q.toLowerCase();
   let r;
-  if(/price|cost|how much|rate|quote/.test(q)) r="Exterior starts at $45, interior at $63, and full details from $135 (sedan). For an exact number, use the <a href='#quote' style='color:var(--ice)'>Instant Quote</a> tool — it takes about 10 seconds!";
+  if(/price|cost|how much|rate|quote/.test(q)) r="Exterior starts at $95, interior at $110, and full details from $210 (sedan). Ceramic coating &amp; paint correction are on the <a href='protection.html' style='color:var(--ice)'>Ceramic Coating</a> page. For an exact number, use the <a href='#quote' style='color:var(--ice)'>Instant Quote</a> tool — it takes about 10 seconds!";
   else if(/area|location|where|serve|come to|fort worth|keller|arlington|burleson/.test(q)) r="We're fully mobile across Fort Worth, Benbrook, White Settlement, Saginaw, Haltom City, North Richland Hills, Keller, Burleson, Crowley, Weatherford & Aledo. Arlington & outer areas may have a small travel fee.";
-  else if(/recommend|which|best|suggest|package/.test(q)) r="If your car just needs a refresh, go with the Interior Refresh ($63) or Quick Shine Exterior ($45). Want the full revival inside and out? The <b>Diamond Revival Full Detail</b> is our most popular. Tell me your vehicle and I'll point you right.";
+  else if(/recommend|which|best|suggest|package/.test(q)) r="If your car just needs a refresh, go with the Interior Refresh ($110) or Quick Shine Exterior ($95). Want the full revival inside and out? The <b>Diamond Revival Full Detail</b> is our top package. Tell me your vehicle and I'll point you right.";
   else if(/book|appoint|schedule|when|available/.test(q)) r="Easy — scroll to <a href='#book' style='color:var(--ice)'>Book Now</a> and pick a date/time, or just call/text <b>(682) 262-6169</b>. I usually confirm same day.";
   else if(/member|monthly|plan|subscri/.test(q)) r="We have monthly plans: Silver $39, Gold $79, and Diamond $129 — recurring maintenance so your ride always looks fresh. See the <a href='#memberships' style='color:var(--ice)'>Memberships</a> section.";
   else if(/fleet|business|commercial|multiple/.test(q)) r="Yes! We handle fleets and multi-vehicle jobs with on-site service and discounts (10% off the 2nd vehicle, 15% off 3+). Check the <a href='#fleet' style='color:var(--ice)'>Fleet</a> section or request pricing.";
   else if(/discount|deal|offer|coupon|first/.test(q)) r="New customers pick a free perk: 10% off, free tire shine, free air freshener, or free interior protectant. We also do military/teacher/first-responder (10%) and referral discounts.";
-  else if(/pet|hair|dog|cat/.test(q)) r="Pet hair is no problem — it's a small add-on (+$25) and we get it out. You can include it in your Instant Quote.";
+  else if(/pet|hair|dog|cat/.test(q)) r="Pet hair is no problem — it's a small add-on (+$40) and we get it out. You can include it in your Instant Quote.";
+  else if(/water|power|electric|outlet|spigot|hose|apartment/.test(q)) r="I bring all the equipment and products, but I need access to your <b>outdoor water spigot</b> and a <b>standard electrical outlet</b>. In an apartment or not sure? Text <b>(682) 262-6169</b> before booking.";
+  else if(/ceramic|coat|paint correct|polish|swirl/.test(q)) r="Ceramic coating and paint correction have their own page with packages and pricing: <a href='protection.html' style='color:var(--ice)'>see Ceramic Coating</a>.";
   else if(/hi|hello|hey|yo/.test(q)) r="Hey there! 👋 Ask me about pricing, packages, areas, or booking.";
   else r="Great question! For specifics, call or text <b>(682) 262-6169</b>, or build a price with the <a href='#quote' style='color:var(--ice)'>Instant Quote</a> tool. Want pricing, areas, or help picking a package?";
   setTimeout(()=>addBubble(r,'bot'),350);
@@ -1233,7 +1259,7 @@ function sendChat(t){if(!t.trim())return;addBubble(t,'me');botReply(t)}
 document.getElementById('chatSend').addEventListener('click',()=>{const i=document.getElementById('chatInput');sendChat(i.value);i.value=''});
 document.getElementById('chatInput').addEventListener('keydown',e=>{if(e.key==='Enter'){sendChat(e.target.value);e.target.value=''}});
 document.getElementById('chatQuick').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
-  const map={pricing:'What are your prices?',area:'Do you serve my area?',recommend:'Which package should I get?',book:'How do I book?'};
+  const map={pricing:'What are your prices?',area:'Do you serve my area?',recommend:'Which package should I get?',book:'How do I book?',water:'Do I need water and power?'};
   sendChat(map[b.dataset.q]);
 }));
 </script>
