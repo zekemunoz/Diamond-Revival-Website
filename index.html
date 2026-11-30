@@ -296,6 +296,19 @@ header.scrolled{background:rgba(7,14,26,.82);backdrop-filter:blur(16px);border-b
 .rev-actions .btn{align-items:center}
 #google-reviews-widget:empty{display:none}
 #google-reviews-widget:not(:empty){margin-bottom:26px}
+.rev-grid-2{max-width:880px;margin:0 auto}
+@media(min-width:760px){.rev-grid-2{grid-template-columns:1fr 1fr}}
+.real-rev{display:flex;flex-direction:column;gap:16px;margin:0}
+.rev-stars{display:flex;gap:4px;color:#F5C451}
+.rev-stars svg{width:18px;height:18px}
+.real-rev blockquote{margin:0;color:var(--platinum);font-size:1.02rem;line-height:1.65;flex:1}
+.real-rev figcaption{display:flex;align-items:center;gap:12px;padding-top:14px;border-top:1px solid var(--line)}
+.rev-av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--gem);color:#08203a;font-family:'Sora';font-weight:700;flex:none}
+.real-rev figcaption b{display:block;color:var(--white);font-weight:600}
+.real-rev figcaption small{color:var(--silver-2);font-size:.82rem}
+.rev-score{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 12px;margin:-6px 0 26px}
+.rev-num{font-family:'Sora';font-weight:800;font-size:1.6rem;color:var(--white)}
+.rev-count{color:var(--silver);font-size:.92rem}
 
 /* ---------- stats / why ---------- */
 .stats{display:grid;gap:16px;grid-template-columns:repeat(2,1fr);margin-top:8px}
@@ -885,10 +898,19 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
          .rev-empty card below. -->
     <div id="google-reviews-widget" class="reveal"></div>
 
-    <div class="rev-empty reveal">
-      <div class="stars-outline" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg></div>
-      <h3>Be one of our first reviews</h3>
-      <p>Diamond Revival is a new local business. Once you've had your detail, an honest Google review is the best way to help other drivers in Fort Worth find us.</p>
+    <!-- Real Google reviews, copied word for word. Add new ones by copying a <figure> block. -->
+    <div class="rev-score reveal"><span class="rev-num">5.0</span><span class="rev-stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg></span><span class="rev-count">2 reviews on Google</span></div>
+    <div class="rev-grid rev-grid-2 reveal">
+      <figure class="rev-card real-rev">
+        <div class="rev-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg></div>
+        <blockquote>&ldquo;Absolutely killed it! They took my car from being a mess to looking straight off the lot! Highly recommend! Worth every penny! Phenomenal work by Diamond Revival!&rdquo;</blockquote>
+        <figcaption><span class="rev-av" aria-hidden="true">T</span><span><b>Trevor K.</b><small>Google review</small></span></figcaption>
+      </figure>
+      <figure class="rev-card real-rev">
+        <div class="rev-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg></div>
+        <blockquote>&ldquo;This guy was awesome from customer service to amazing work i will be booking again! Thank you&rdquo;</blockquote>
+        <figcaption><span class="rev-av" aria-hidden="true">H</span><span><b>Hunter M.</b><small>Google review</small></span></figcaption>
+      </figure>
     </div>
 
     <div class="rev-actions reveal">
