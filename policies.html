@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking Policies | Diamond Revival Mobile Detailing</title>
+<meta name="description" content="Deposits, cancellations, condition charges, weather, payment and our 48-hour re-do guarantee for Diamond Revival Mobile Detailing.">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2186935231891323');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2186935231891323&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+     
+<!-- ============================================================
+     QUICK EDITS — change these everywhere they appear:
+     • Phone:  (682) 262-6169   /   tel:+16822626169
+     • Email:  diamondrevivaldetailing@gmail.com
+     • Replace gallery / review placeholders with your real photos.
+     • Forms below are pre-wired for Netlify Forms (see note in chat).
+     ============================================================ -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --abyss:#070E1A;
+  --navy:#0B1B33;
+  --navy-2:#0F2647;
+  --navy-card:#11233F;
+  --line:rgba(200,213,232,.12);
+  --silver:#AEBBCF;
+  --silver-2:#7E8DA6;
+  --platinum:#E9EEF6;
+  --white:#FFFFFF;
+  --ice:#7FD4F0;
+  --ice-2:#BFE9F7;
+  --gold-glow:rgba(127,212,240,.0);
+  --shadow:0 24px 60px -20px rgba(0,0,0,.7);
+  --radius:18px;
+  --maxw:1180px;
+  --gem:linear-gradient(135deg,#E9EEF6 0%,#AEBBCF 38%,#7FD4F0 70%,#E9EEF6 100%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Inter',system-ui,sans-serif;
+  background:var(--abyss);
+  color:var(--platinum);
+  line-height:1.6;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4,.display{font-family:'Sora',sans-serif;line-height:1.08;letter-spacing:-.02em}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.eyebrow{
+  font-family:'Sora';font-size:.72rem;font-weight:600;letter-spacing:.28em;
+  text-transform:uppercase;color:var(--ice);display:inline-flex;align-items:center;gap:10px;
+}
+.eyebrow::before{content:"";width:22px;height:1px;background:var(--ice);opacity:.7}
+.section{padding:92px 0;position:relative}
+.section-head{max-width:640px;margin-bottom:46px}
+.section-head h2{font-size:clamp(1.9rem,5vw,3rem);font-weight:700;margin:16px 0 14px}
+.section-head p{color:var(--silver);font-size:1.05rem}
+
+/* diamond facet glint — reused signature accent */
+.glint{position:relative;overflow:hidden}
+.glint::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(115deg,transparent 30%,rgba(191,233,247,.14) 47%,rgba(255,255,255,.28) 50%,rgba(191,233,247,.14) 53%,transparent 70%);
+  transform:translateX(-120%);transition:transform .9s cubic-bezier(.2,.7,.2,1);
+}
+.glint:hover::after{transform:translateX(120%)}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  font-family:'Sora';font-weight:600;font-size:.95rem;letter-spacing:.01em;
+  padding:15px 26px;border-radius:999px;cursor:pointer;border:1px solid transparent;
+  transition:transform .25s,box-shadow .25s,background .25s,border-color .25s;white-space:nowrap;
+}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--gem);color:#08203a;font-weight:700;box-shadow:0 10px 30px -8px rgba(127,212,240,.5)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 38px -8px rgba(127,212,240,.65)}
+.btn-ghost{background:rgba(255,255,255,.04);border-color:var(--line);color:var(--platinum)}
+.btn-ghost:hover{border-color:var(--ice);color:var(--white);background:rgba(127,212,240,.08)}
+.btn-outline{background:transparent;border-color:rgba(174,187,207,.4);color:var(--platinum)}
+.btn-outline:hover{border-color:var(--ice);color:var(--white)}
+
+/* ---------- nav ---------- */
+header{position:fixed;top:0;left:0;right:0;z-index:90;transition:background .35s,backdrop-filter .35s,border-color .35s;border-bottom:1px solid transparent}
+header.scrolled{background:rgba(7,14,26,.82);backdrop-filter:blur(16px);border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Sora';font-weight:700;font-size:1.12rem;letter-spacing:-.01em}
+.brand .mark{width:32px;height:32px;flex:none}
+.brand b{background:var(--gem);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav-links{display:none;gap:22px;align-items:center}
+.nav-links a{font-size:.9rem;color:var(--silver);font-weight:500;transition:color .2s;white-space:nowrap}
+.nav-links a:hover{color:var(--white)}
+.nav-cta{display:none}
+.menu-btn{display:flex;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:8px}
+.menu-btn span{width:24px;height:2px;background:var(--platinum);border-radius:2px;transition:.3s}
+.mobile-menu{position:fixed;inset:74px 0 auto 0;background:rgba(7,14,26,.97);backdrop-filter:blur(20px);border-bottom:1px solid var(--line);padding:18px 22px 26px;display:none;flex-direction:column;gap:4px;z-index:89}
+.mobile-menu.open{display:flex}
+.mobile-menu a{padding:13px 8px;color:var(--silver);border-bottom:1px solid var(--line);font-weight:500}
+.mobile-menu a:last-of-type{border-bottom:0}
+.mobile-menu .btn{margin-top:14px}
+@media(min-width:1180px){
+  .nav-links{display:flex}
+  .nav-cta{display:inline-flex}
+  .menu-btn{display:none}
+}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding-top:74px;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-2;
+  background:
+    radial-gradient(1100px 700px at 78% 8%,rgba(127,212,240,.16),transparent 60%),
+    radial-gradient(900px 600px at 12% 92%,rgba(15,38,71,.9),transparent 55%),
+    linear-gradient(160deg,#0A1730 0%,#070E1A 60%,#050A14 100%);
+}
+.hero-facets{position:absolute;inset:0;z-index:-1;opacity:.5;
+  background-image:
+    linear-gradient(115deg,transparent 49.6%,rgba(174,187,207,.07) 49.8%,rgba(174,187,207,.07) 50.2%,transparent 50.4%),
+    linear-gradient(65deg,transparent 49.6%,rgba(127,212,240,.05) 49.8%,rgba(127,212,240,.05) 50.2%,transparent 50.4%);
+  background-size:140px 140px,200px 200px;
+  -webkit-mask-image:radial-gradient(120% 90% at 70% 30%,#000 30%,transparent 75%);
+  mask-image:radial-gradient(120% 90% at 70% 30%,#000 30%,transparent 75%);
+}
+.sweep{position:absolute;top:0;left:-40%;width:40%;height:100%;z-index:-1;pointer-events:none;
+  background:linear-gradient(105deg,transparent,rgba(191,233,247,.10) 45%,rgba(255,255,255,.16) 50%,rgba(191,233,247,.10) 55%,transparent);
+  filter:blur(2px);animation:sweep 7.5s ease-in-out infinite;}
+@keyframes sweep{0%{left:-45%}55%,100%{left:130%}}
+.hero-inner{max-width:760px}
+.hero h1{font-size:clamp(2.4rem,7vw,4.6rem);font-weight:800;margin:22px 0 18px}
+.hero h1 .rev{background:var(--gem);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--silver);max-width:600px;margin-bottom:34px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:13px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:38px;color:var(--silver-2);font-size:.86rem}
+.hero-meta span{display:inline-flex;align-items:center;gap:7px}
+.hero-meta svg{width:16px;height:16px;color:var(--ice)}
+.scroll-cue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--silver-2);display:flex;flex-direction:column;align-items:center;gap:8px;z-index:1}
+.scroll-cue i{width:1px;height:34px;background:linear-gradient(var(--ice),transparent);display:block;animation:cue 2s ease-in-out infinite}
+@keyframes cue{0%,100%{opacity:.3;transform:scaleY(.6)}50%{opacity:1;transform:scaleY(1)}}
+
+/* ---------- trust strip ---------- */
+.trust{background:linear-gradient(var(--navy),var(--navy-2));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust .wrap{display:flex;flex-wrap:wrap;gap:14px 30px;justify-content:center;padding-top:24px;padding-bottom:24px}
+.trust-item{display:flex;align-items:center;gap:10px;font-family:'Sora';font-size:.85rem;font-weight:500;color:var(--silver)}
+.trust-item svg{width:20px;height:20px;color:var(--ice);flex:none}
+
+/* ---------- services ---------- */
+.svc-grid{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:760px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
+.svc-card{background:linear-gradient(180deg,var(--navy-card),var(--navy));border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;transition:transform .3s,border-color .3s}
+.svc-card:hover{transform:translateY(-5px);border-color:rgba(127,212,240,.4)}
+.svc-icon{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(127,212,240,.1);border:1px solid rgba(127,212,240,.25);margin-bottom:18px}
+.svc-icon svg{width:26px;height:26px;color:var(--ice)}
+.svc-card h3{font-size:1.3rem;font-weight:600;margin-bottom:14px}
+.svc-list{list-style:none;display:flex;flex-direction:column;gap:9px}
+.svc-list li{display:flex;gap:10px;font-size:.92rem;color:var(--silver)}
+.svc-list li::before{content:"";width:6px;height:6px;margin-top:8px;flex:none;background:var(--gem);transform:rotate(45deg)}
+
+/* ---------- pricing ---------- */
+.price-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:30px}
+.price-tab{padding:11px 20px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);font-family:'Sora';font-weight:600;font-size:.9rem;color:var(--silver);cursor:pointer;transition:.25s}
+.price-tab.active{background:var(--gem);color:#08203a;border-color:transparent}
+.price-grid{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:680px){.price-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.price-grid{grid-template-columns:repeat(3,1fr)}}
+.price-pane{display:none}
+.price-pane.active{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:680px){.price-pane.active{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.price-pane.active{grid-template-columns:repeat(3,1fr)}}
+.price-card{position:relative;background:linear-gradient(180deg,var(--navy-card),var(--navy));border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;display:flex;flex-direction:column;transition:transform .3s,border-color .3s}
+.price-card:hover{transform:translateY(-5px);border-color:rgba(127,212,240,.4)}
+.price-card.feature{border-color:rgba(127,212,240,.55);box-shadow:0 0 0 1px rgba(127,212,240,.25),var(--shadow)}
+.tag{position:absolute;top:-12px;left:26px;background:var(--gem);color:#08203a;font-family:'Sora';font-weight:700;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;padding:5px 13px;border-radius:999px}
+.price-card h3{font-size:1.25rem;font-weight:600;margin-bottom:6px}
+.price-card .from{font-size:.78rem;color:var(--silver-2);text-transform:uppercase;letter-spacing:.1em}
+.price-card .amt{font-family:'Sora';font-weight:800;font-size:2.6rem;margin:4px 0 6px;background:var(--gem);-webkit-background-clip:text;background-clip:text;color:transparent}
+.price-card .amt small{font-size:1rem;color:var(--silver-2);-webkit-text-fill-color:var(--silver-2)}
+.vehrow{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 16px}
+.vehrow span{font-size:.72rem;color:var(--silver);background:rgba(255,255,255,.04);border:1px solid var(--line);padding:4px 9px;border-radius:8px}
+.price-card ul{list-style:none;display:flex;flex-direction:column;gap:9px;margin:6px 0 24px;flex:1}
+.price-card ul li{display:flex;gap:9px;font-size:.9rem;color:var(--silver)}
+.price-card ul li svg{width:16px;height:16px;color:var(--ice);flex:none;margin-top:3px}
+.price-note{margin-top:26px;font-size:.85rem;color:var(--silver-2);text-align:center}
+
+/* ---------- quote calculator ---------- */
+#quote{background:linear-gradient(180deg,var(--navy),var(--abyss))}
+.calc{display:grid;gap:30px;grid-template-columns:1fr}
+@media(min-width:920px){.calc{grid-template-columns:1.1fr .9fr;align-items:start}}
+.calc-form{background:var(--navy-card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px}
+.field{margin-bottom:22px}
+.field>label{display:block;font-family:'Sora';font-weight:600;font-size:.85rem;margin-bottom:11px;color:var(--platinum)}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{padding:10px 15px;border-radius:11px;border:1px solid var(--line);background:rgba(255,255,255,.03);font-size:.85rem;color:var(--silver);cursor:pointer;transition:.2s;user-select:none}
+.chip:hover{border-color:rgba(127,212,240,.4)}
+.chip.sel{background:rgba(127,212,240,.14);border-color:var(--ice);color:var(--white)}
+.toggles{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.toggle{display:flex;align-items:center;gap:10px;padding:11px 13px;border:1px solid var(--line);border-radius:11px;background:rgba(255,255,255,.03);cursor:pointer;font-size:.85rem;color:var(--silver);transition:.2s}
+.toggle.sel{border-color:var(--ice);background:rgba(127,212,240,.12);color:var(--white)}
+.toggle .box{width:18px;height:18px;border:1px solid var(--silver-2);border-radius:5px;flex:none;display:grid;place-items:center}
+.toggle.sel .box{background:var(--gem);border-color:transparent}
+.toggle.sel .box::after{content:"✓";color:#08203a;font-size:.7rem;font-weight:800}
+.calc-result{position:sticky;top:90px;background:linear-gradient(165deg,var(--navy-2),var(--navy));border:1px solid rgba(127,212,240,.35);border-radius:var(--radius);padding:32px 28px;text-align:center}
+.calc-result .lbl{font-family:'Sora';font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ice)}
+.calc-result .est{font-family:'Sora';font-weight:800;font-size:3rem;margin:8px 0 2px;background:var(--gem);-webkit-background-clip:text;background-clip:text;color:transparent}
+.calc-result .estsub{color:var(--silver-2);font-size:.85rem;margin-bottom:20px}
+.calc-result .summary{text-align:left;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;margin:18px 0;display:flex;flex-direction:column;gap:8px;font-size:.85rem;color:var(--silver)}
+.calc-result .summary b{color:var(--white);font-weight:600}
+.calc-result .btn{width:100%}
+.calc-result small{display:block;margin-top:14px;color:var(--silver-2);font-size:.76rem}
+
+/* ---------- offer band ---------- */
+.offer{background:linear-gradient(110deg,var(--navy-2),var(--navy));border:1px solid rgba(127,212,240,.3);border-radius:24px;padding:42px 34px;text-align:center;position:relative;overflow:hidden}
+.offer::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 220px at 50% -10%,rgba(127,212,240,.18),transparent 70%)}
+.offer h2{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;position:relative}
+.offer p{color:var(--silver);margin:12px auto 24px;max-width:540px;position:relative}
+.offer-opts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;position:relative}
+.offer-opts span{background:rgba(255,255,255,.05);border:1px solid var(--line);padding:9px 16px;border-radius:999px;font-size:.85rem;font-family:'Sora';font-weight:500}
+
+/* ---------- gallery ---------- */
+.ba{max-width:760px;margin:0 auto 14px;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);position:relative;aspect-ratio:4/3;user-select:none;touch-action:none;cursor:ew-resize;background:var(--navy)}
+.ba img.layer{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.ba-cap{max-width:760px;margin:0 auto 34px;text-align:center;color:var(--silver-2);font-size:.85rem}
+.ba .layer{position:absolute;inset:0;display:grid;place-items:center;font-family:'Sora';font-weight:700;color:rgba(255,255,255,.5)}
+.ba .before{background:linear-gradient(135deg,#1a2436,#0c1626)}
+.ba .after{background:linear-gradient(135deg,#10324d,#0d2238);clip-path:inset(0 0 0 50%);}
+.ba .badge{position:absolute;top:14px;padding:5px 12px;border-radius:999px;font-family:'Sora';font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.ba .badge.b1{left:14px;background:rgba(0,0,0,.5);color:var(--silver)}
+.ba .badge.b2{right:14px;background:var(--gem);color:#08203a}
+.ba .handle{position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--gem);transform:translateX(-50%);cursor:ew-resize;z-index:2}
+.ba .badge{z-index:2}
+.ba .handle::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:var(--gem);color:#08203a;display:grid;place-items:center;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+.gal-grid{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:760px){.gal-grid{grid-template-columns:repeat(4,1fr)}}
+.gal-photo{position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;border:1px solid var(--line);margin:0}
+.gal-photo img{width:100%;height:100%;object-fit:cover}
+.gal-photo figcaption{position:absolute;top:10px;left:10px;padding:4px 11px;border-radius:999px;font-family:'Sora';font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.55);color:var(--silver)}
+.gal-photo.after figcaption{background:var(--gem);color:#08203a}
+.gal-tile{aspect-ratio:3/4;border-radius:14px;border:1px dashed var(--line);background:linear-gradient(135deg,var(--navy-card),var(--navy));display:grid;place-items:center;color:var(--silver-2);text-align:center;font-size:.78rem;padding:12px;gap:8px}
+.gal-tile svg{width:26px;height:26px;opacity:.5}
+
+/* ---------- memberships ---------- */
+#memberships{background:linear-gradient(180deg,var(--abyss),var(--navy))}
+.mem-grid{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:760px){.mem-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* ---------- fleet ---------- */
+.fleet{display:grid;gap:34px;grid-template-columns:1fr;align-items:center}
+@media(min-width:880px){.fleet{grid-template-columns:1fr 1fr}}
+.fleet-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}
+.fleet-list div{display:flex;align-items:center;gap:9px;font-size:.92rem;color:var(--silver)}
+.fleet-list svg{width:18px;height:18px;color:var(--ice);flex:none}
+.fleet-card{background:var(--navy-card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px}
+
+/* ---------- reviews ---------- */
+.rev-grid{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:760px){.rev-grid{grid-template-columns:repeat(3,1fr)}}
+.rev-card{background:linear-gradient(180deg,var(--navy-card),var(--navy));border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.rev-actions{display:flex;flex-wrap:wrap;gap:13px;justify-content:center;margin-top:30px}
+.rev-empty{max-width:640px;margin:0 auto;text-align:center;background:linear-gradient(180deg,var(--navy-card),var(--navy));border:1px solid var(--line);border-radius:var(--radius);padding:40px 28px}
+.rev-empty .stars-outline{display:flex;gap:6px;justify-content:center;margin-bottom:16px}
+.rev-empty .stars-outline svg{width:24px;height:24px;color:var(--silver-2)}
+.rev-empty h3{font-size:1.3rem;font-weight:600;margin-bottom:10px}
+.rev-empty p{color:var(--silver);font-size:.98rem}
+.need-grid{display:grid;gap:16px;grid-template-columns:1fr;max-width:860px;margin:0 auto}
+@media(min-width:700px){.need-grid{grid-template-columns:1fr 1fr}}
+.need-card{background:var(--navy-card);border:1px solid rgba(127,212,240,.35);border-radius:var(--radius);padding:26px 24px;display:flex;gap:16px;align-items:flex-start}
+.need-card .ic{width:48px;height:48px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(127,212,240,.1);border:1px solid rgba(127,212,240,.3)}
+.need-card .ic svg{width:24px;height:24px;color:var(--ice)}
+.need-card h3{font-size:1.08rem;font-weight:600;margin-bottom:6px}
+.need-card p{color:var(--silver);font-size:.92rem}
+.need-note{max-width:860px;margin:18px auto 0;text-align:center;color:var(--silver);font-size:.95rem}
+.need-note b{color:var(--platinum)}
+.check-line{display:flex;gap:10px;align-items:flex-start;font-size:.86rem;color:var(--silver);margin:2px 0 16px;cursor:pointer}
+.check-line input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:#7FD4F0}
+.nav-links a.nav-coat{color:var(--ice)}
+.rev-actions .btn{align-items:center}
+#google-reviews-widget:empty{display:none}
+#google-reviews-widget:not(:empty){margin-bottom:26px}
+.rev-grid-2{max-width:880px;margin:0 auto}
+@media(min-width:760px){.rev-grid-2{grid-template-columns:1fr 1fr}}
+.real-rev{display:flex;flex-direction:column;gap:16px;margin:0}
+.rev-stars{display:flex;gap:4px;color:#F5C451}
+.rev-stars svg{width:18px;height:18px}
+.real-rev blockquote{margin:0;color:var(--platinum);font-size:1.02rem;line-height:1.65;flex:1}
+.real-rev figcaption{display:flex;align-items:center;gap:12px;padding-top:14px;border-top:1px solid var(--line)}
+.rev-av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--gem);color:#08203a;font-family:'Sora';font-weight:700;flex:none}
+.real-rev figcaption b{display:block;color:var(--white);font-weight:600}
+.real-rev figcaption small{color:var(--silver-2);font-size:.82rem}
+.rev-score{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 12px;margin:-6px 0 26px}
+.rev-num{font-family:'Sora';font-weight:800;font-size:1.6rem;color:var(--white)}
+.rev-count{color:var(--silver);font-size:.92rem}
+
+/* ---------- stats / why ---------- */
+.stats{display:grid;gap:16px;grid-template-columns:repeat(2,1fr);margin-top:8px}
+@media(min-width:760px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:var(--navy-card);border:1px solid var(--line);border-radius:16px;padding:24px 18px;text-align:center}
+.stat b{display:block;font-family:'Sora';font-weight:800;font-size:1.9rem;background:var(--gem);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:.82rem;color:var(--silver)}
+
+/* ---------- book + contact ---------- */
+.book-grid{display:grid;gap:30px;grid-template-columns:1fr}
+@media(min-width:920px){.book-grid{grid-template-columns:1fr 1fr}}
+.form-card{background:var(--navy-card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px}
+.form-card label{display:block;font-size:.82rem;font-family:'Sora';font-weight:600;margin:0 0 7px}
+.form-card input,.form-card select,.form-card textarea{
+  width:100%;padding:13px 14px;margin-bottom:16px;background:rgba(255,255,255,.04);
+  border:1px solid var(--line);border-radius:11px;color:var(--white);font-family:inherit;font-size:.95rem;transition:border-color .2s;
+}
+.form-card input:focus,.form-card select:focus,.form-card textarea:focus{outline:none;border-color:var(--ice)}
+.form-card .row{display:grid;gap:0 14px;grid-template-columns:1fr 1fr}
+.form-card option{background:var(--navy)}
+.form-card .check-line{display:flex;gap:10px;align-items:flex-start;font-family:'Inter',sans-serif;font-weight:400;font-size:.86rem;color:var(--silver);margin:2px 0 14px}
+.form-card .check-line input{width:18px;height:18px;padding:0;margin:2px 0 0;flex:none;accent-color:#7FD4F0}
+.form-msg{display:none;padding:14px;border-radius:11px;background:rgba(127,212,240,.12);border:1px solid var(--ice);color:var(--white);font-size:.9rem;margin-top:6px}
+/* thank-you takeover */
+.thankyou{position:fixed;inset:0;z-index:200;display:none;place-items:center;text-align:center;padding:30px;
+  background:radial-gradient(900px 600px at 50% 0%,rgba(127,212,240,.16),transparent 60%),linear-gradient(160deg,#0A1730,#070E1A 70%);}
+.thankyou.show{display:grid;animation:tyfade .5s ease both}
+@keyframes tyfade{from{opacity:0}to{opacity:1}}
+.thankyou-inner{max-width:520px}
+.thankyou .check{width:88px;height:88px;margin:0 auto 26px;border-radius:50%;display:grid;place-items:center;background:var(--gem);box-shadow:0 16px 44px -10px rgba(127,212,240,.6);animation:typop .6s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes typop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
+.thankyou .check svg{width:44px;height:44px;color:#08203a}
+.thankyou h2{font-size:clamp(1.9rem,6vw,2.8rem);font-weight:800;margin-bottom:14px}
+.thankyou h2 span{background:var(--gem);-webkit-background-clip:text;background-clip:text;color:transparent}
+.thankyou p{color:var(--silver);font-size:1.08rem;margin-bottom:30px}
+.thankyou .ty-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.thankyou .small{margin-top:26px;font-size:.85rem;color:var(--silver-2)}
+.contact-side{display:flex;flex-direction:column;gap:14px}
+.contact-row{display:flex;align-items:center;gap:14px;padding:16px 18px;background:var(--navy-card);border:1px solid var(--line);border-radius:14px}
+.contact-row .ic{width:42px;height:42px;border-radius:11px;background:rgba(127,212,240,.1);border:1px solid rgba(127,212,240,.25);display:grid;place-items:center;flex:none}
+.contact-row .ic svg{width:20px;height:20px;color:var(--ice)}
+.contact-row b{display:block;font-family:'Sora';font-size:.95rem}
+.contact-row span{font-size:.84rem;color:var(--silver)}
+.area-map{background:var(--navy-card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.area-map h4{font-family:'Sora';font-size:1rem;margin-bottom:12px}
+.area-tags{display:flex;flex-wrap:wrap;gap:8px}
+.area-tags span{font-size:.78rem;color:var(--silver);background:rgba(255,255,255,.04);border:1px solid var(--line);padding:6px 11px;border-radius:8px}
+
+/* ---------- footer ---------- */
+footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 30px}
+.foot-grid{display:grid;gap:30px;grid-template-columns:1fr;margin-bottom:34px}
+@media(min-width:760px){.foot-grid{grid-template-columns:1.6fr 1fr 1fr}}
+.foot-grid p{color:var(--silver);font-size:.9rem;margin-top:14px;max-width:320px}
+.foot-col h4{font-family:'Sora';font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--silver-2);margin-bottom:14px}
+.foot-col a{display:block;color:var(--silver);font-size:.9rem;padding:5px 0;transition:color .2s}
+.foot-col a:hover{color:var(--white)}
+.foot-social{display:flex;gap:10px;margin-top:16px}
+.foot-social a{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);display:grid;place-items:center;transition:.2s}
+.foot-social a:hover{border-color:var(--ice);background:rgba(127,212,240,.1)}
+.foot-social svg{width:18px;height:18px;color:var(--silver)}
+.foot-bottom{border-top:1px solid var(--line);padding-top:22px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:var(--silver-2);font-size:.8rem}
+
+/* ---------- floating + sticky ---------- */
+.floats{position:fixed;right:16px;bottom:84px;z-index:80;display:flex;flex-direction:column;gap:12px}
+.fab{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;box-shadow:0 10px 26px -6px rgba(0,0,0,.6);border:0;cursor:pointer;transition:transform .25s}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:24px;height:24px}
+.fab.call{background:var(--gem)}.fab.call svg{color:#08203a}
+.fab.text{background:var(--navy-2);border:1px solid var(--line)}.fab.text svg{color:var(--ice)}
+.sticky-book{position:fixed;bottom:0;left:0;right:0;z-index:81;background:rgba(7,14,26,.92);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:11px 16px;display:flex;gap:10px}
+.sticky-book .btn{flex:1;padding:13px}
+@media(min-width:920px){.sticky-book{display:none}.floats{bottom:24px}}
+
+/* ---------- chat ---------- */
+.chat-fab{position:fixed;right:16px;bottom:150px;z-index:82;width:58px;height:58px;border-radius:50%;background:var(--gem);border:0;display:grid;place-items:center;cursor:pointer;box-shadow:0 12px 30px -6px rgba(127,212,240,.5);transition:transform .25s}
+.chat-fab:hover{transform:scale(1.08)}
+.chat-fab svg{width:26px;height:26px;color:#08203a}
+@media(min-width:920px){.chat-fab{bottom:90px}}
+.chat-panel{position:fixed;right:16px;bottom:150px;z-index:83;width:min(360px,calc(100vw - 32px));height:480px;max-height:70vh;background:var(--navy);border:1px solid rgba(127,212,240,.3);border-radius:20px;box-shadow:var(--shadow);display:none;flex-direction:column;overflow:hidden}
+.chat-panel.open{display:flex}
+@media(min-width:920px){.chat-panel{bottom:90px}}
+.chat-head{background:linear-gradient(110deg,var(--navy-2),var(--navy));padding:16px 18px;display:flex;align-items:center;gap:11px;border-bottom:1px solid var(--line)}
+.chat-head .dot{width:34px;height:34px;border-radius:10px;background:var(--gem);display:grid;place-items:center;color:#08203a;font-family:'Sora';font-weight:800}
+.chat-head b{font-family:'Sora';font-size:.95rem}
+.chat-head span{font-size:.74rem;color:var(--ice);display:flex;align-items:center;gap:6px}
+.chat-head span::before{content:"";width:7px;height:7px;border-radius:50%;background:#46d39a}
+.chat-head .x{margin-left:auto;background:none;border:0;color:var(--silver);font-size:1.4rem;cursor:pointer;line-height:1}
+.chat-body{flex:1;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:12px}
+.bubble{max-width:84%;padding:11px 14px;border-radius:14px;font-size:.88rem;line-height:1.5}
+.bubble.bot{align-self:flex-start;background:var(--navy-card);border:1px solid var(--line);border-bottom-left-radius:4px}
+.bubble.me{align-self:flex-end;background:var(--gem);color:#08203a;border-bottom-right-radius:4px;font-weight:500}
+.chat-quick{display:flex;flex-wrap:wrap;gap:7px;padding:0 18px 12px}
+.chat-quick button{font-size:.78rem;padding:7px 11px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--silver);cursor:pointer;transition:.2s}
+.chat-quick button:hover{border-color:var(--ice);color:var(--white)}
+.chat-input{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+.chat-input input{flex:1;padding:11px 13px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:11px;color:var(--white);font-family:inherit;font-size:.88rem}
+.chat-input input:focus{outline:none;border-color:var(--ice)}
+.chat-input button{background:var(--gem);border:0;border-radius:11px;width:44px;display:grid;place-items:center;cursor:pointer}
+.chat-input button svg{width:18px;height:18px;color:#08203a}
+
+/* ---------- reveal anim ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+:focus-visible{outline:2px solid var(--ice);outline-offset:3px;border-radius:6px}
+/* ---------- policies page ---------- */
+.pol-hero{padding:150px 0 40px;background:linear-gradient(180deg,var(--navy),var(--abyss))}
+.pol-hero h1{font-size:clamp(2rem,6vw,3.2rem);font-weight:700;margin:16px 0 12px}
+.pol-hero p{color:var(--silver);max-width:640px}
+.pol-hero .upd{font-size:.8rem;color:var(--silver-2);margin-top:14px}
+.pol-jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.pol-jump a{font-size:.78rem;color:var(--silver);background:rgba(255,255,255,.04);border:1px solid var(--line);padding:7px 12px;border-radius:999px}
+.pol-jump a:hover{color:var(--ice);border-color:rgba(127,212,240,.45)}
+.pol{max-width:820px;margin:0 auto;padding:0 22px}
+.pol-sec{padding:34px 0;border-top:1px solid var(--line);scroll-margin-top:90px}
+.pol-sec h2{font-size:clamp(1.35rem,4vw,1.75rem);font-weight:700;margin-bottom:14px}
+.pol-sec h3{font-size:1rem;font-weight:600;margin:18px 0 6px;color:var(--platinum)}
+.pol-sec p,.pol-sec li{color:var(--silver);font-size:.97rem}
+.pol-sec p+p{margin-top:10px}
+.pol-sec ul{margin:8px 0 0 20px}
+.pol-sec li{margin:5px 0}
+.pol-sec b{color:var(--platinum)}
+.pol-sec a{color:var(--ice);text-decoration:underline}
+.pol-key{background:var(--navy-card);border:1px solid rgba(127,212,240,.35);border-radius:14px;padding:16px 18px;margin:14px 0}
+.pol-key p{color:var(--platinum)}
+.pol-table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.93rem}
+.pol-table th,.pol-table td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.pol-table th{font-family:'Sora';font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--silver-2);font-weight:600}
+.pol-table td{color:var(--silver)}
+.pol-table td:last-child{white-space:nowrap;color:var(--platinum);font-weight:600}
+.tag-quote{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;color:#1a0f00;background:#FFA53A;border-radius:6px;padding:3px 8px;white-space:nowrap}
+.pol-pay{display:grid;gap:12px;grid-template-columns:1fr;margin-top:12px}
+@media(min-width:640px){.pol-pay{grid-template-columns:1fr 1fr}}
+.pol-pay div{background:var(--navy-card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.pol-pay h3{margin:0 0 4px}
+.pol-cta{text-align:center;padding:50px 0 90px}
+.pol-cta .btn{margin:6px}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="/" class="brand" aria-label="Diamond Revival home">
+      <svg class="mark" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#E9EEF6"/><stop offset=".5" stop-color="#7FD4F0"/><stop offset="1" stop-color="#AEBBCF"/>
+        </linearGradient></defs>
+        <path d="M50 4 96 38 50 96 4 38Z" stroke="url(#g)" stroke-width="4"/>
+        <path d="M28 38h44L50 96ZM50 4 28 38M50 4 72 38M4 38h24M72 38h24M50 4 50 38" stroke="url(#g)" stroke-width="2.5" opacity=".75"/>
+      </svg>
+      <span>Diamond <b>Revival</b></span>
+    </a>
+    <nav class="nav-links">
+      <a href="/#services">Services</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#quote">Instant Quote</a>
+      <a href="protection.html" class="nav-coat">Ceramic Coating</a>
+      <a href="fleet.html">Fleet &amp; Dealership</a>
+      <a href="/#gallery">Results</a>
+      <a href="/#memberships">Memberships</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <a href="/#book" class="btn btn-primary nav-cta">Book Now</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobileMenu">
+  <a href="/#services">Services</a>
+  <a href="/#pricing">Pricing</a>
+  <a href="/#quote">Instant Quote</a>
+  <a href="protection.html">Ceramic Coating &amp; Paint Correction</a>
+  <a href="fleet.html">Fleet &amp; Dealership</a>
+  <a href="/#gallery">Results</a>
+  <a href="/#memberships">Memberships</a>
+  <a href="/#contact">Contact</a>
+  <a href="policies.html">Policies</a>
+  <a href="/#book" class="btn btn-primary">Book Now</a>
+</nav>
+
+<!-- ===== POLICIES ===== -->
+<section class="pol-hero">
+  <div class="wrap">
+    <span class="eyebrow">Booking Policies</span>
+    <h1>Clear rules, no surprises</h1>
+    <p>Everything you need to know before your detail: deposits, cancellations, what to have ready, extra charges, weather, payment and the re-do guarantee. These policies apply to every booking.</p>
+    <p class="upd">Last updated December 1, 2026</p>
+    <nav class="pol-jump" aria-label="Jump to a policy">
+      <a href="#deposit">Deposit</a>
+      <a href="#cancel">Cancelling</a>
+      <a href="#arrival">Arrival &amp; no-shows</a>
+      <a href="#prep">Getting ready</a>
+      <a href="#charges">Extra charges</a>
+      <a href="#weather">Weather</a>
+      <a href="#travel">Travel fee</a>
+      <a href="#pay">Payment &amp; refunds</a>
+      <a href="#guarantee">Re-do guarantee</a>
+      <a href="#condition">Vehicle condition</a>
+      <a href="#photos">Photos &amp; privacy</a>
+      <a href="#referral">Referrals</a>
+      <a href="#rights">Your rights</a>
+    </nav>
+  </div>
+</section>
+
+<div class="pol">
+
+  <section class="pol-sec" id="deposit">
+    <h2>Booking &amp; deposit</h2>
+    <div class="pol-key"><p><b>A $40 deposit holds your appointment.</b> It goes toward your final total, so it's not an extra charge.</p></div>
+    <ul>
+      <li>Your appointment is confirmed once I receive your deposit.</li>
+      <li>Pay the deposit by Zelle or by card through the secure deposit link (see <a href="#pay">Payment</a>).</li>
+      <li>Paint correction and ceramic coating appointments come with written terms that I'll send before your appointment.</li>
+    </ul>
+  </section>
+
+  <section class="pol-sec" id="cancel">
+    <h2>Cancelling &amp; rescheduling</h2>
+    <div class="pol-key"><p><b>Free with notice:</b> 48 hours for regular details, 72 hours for paint correction and ceramic coatings. Your deposit moves to your new date, or is refunded if you cancel.</p></div>
+    <ul>
+      <li><b>Booked less than 48 hours out?</b> You can still cancel free within 1 hour of booking.</li>
+      <li><b>Late cancellations:</b> with less notice, the $40 deposit is kept to cover the reserved time. Nothing more is charged. If I'm able to fill your spot with another customer, I'll apply your deposit to a new appointment within 60 days instead.</li>
+      <li><b>Repeat cancellations:</b> after three cancelled bookings in a row, your next deposit is non-refundable, even with proper notice. The count resets once I complete a detail for you.</li>
+      <li>To cancel or reschedule, call or text <a href="sms:+16822626169">(682) 262-6169</a>.</li>
+    </ul>
+  </section>
+
+  <section class="pol-sec" id="arrival">
+    <h2>Arrival window, delays &amp; no-shows</h2>
+    <ul>
+      <li><b>1-hour arrival window.</b> A 9:00 booking means I'll pull up between 9 and 10. I'll text you when I'm on my way.</li>
+      <li><b>If I'm late:</b> if I arrive more than 30 minutes after your window ends, you can reschedule without losing your deposit.</li>
+      <li><b>15-minute grace period</b> when I arrive, to move the car or grab your things. After that, I may finish what fits in the remaining time (and take the rest off your bill) or reschedule.</li>
+      <li><b>No-shows:</b> if I can't start within 30 minutes of arriving, because no one is available, I can't get the keys or access the vehicle, or there's no working water or power, it counts as a no-show and the deposit is kept. I'll always call and text before I leave.</li>
+    </ul>
+  </section>
+
+  <section class="pol-sec" id="prep">
+    <h2>Getting ready for your detail</h2>
+    <ul>
+      <li><b>Water:</b> a working outdoor faucet within 75 feet of where the vehicle is parked.</li>
+      <li><b>Power:</b> a working standard outlet within 30 feet of the vehicle.</li>
+      <li><b>Space:</b> room to walk all the way around the vehicle and open every door, and the keys or an unlocked vehicle.</li>
+      <li><b>Permission:</b> if you live in an apartment, HOA or are booking at work, make sure I'm allowed to work there. If property staff ask me to stop, completed work is still due.</li>
+      <li><b>Clear it out:</b> please remove cash, valuables and personal items. Anything I find is bagged and handed back at the end.</li>
+      <li><b>Car seats:</b> please remove child seats. If they're left in, I clean around them; I don't remove or reinstall them.</li>
+      <li><b>Moving the car:</b> I don't drive customer vehicles. If the car needs to be moved for access, I'll ask you to move it.</li>
+      <li><b>Tell me up front</b> about pet hair, heavy stains, smells, mold, vomit or other messes, and any damage, repaints, leaks or electrical issues.</li>
+    </ul>
+  </section>
+
+  <section class="pol-sec" id="charges">
+    <h2>Extra charges for vehicle condition</h2>
+    <p>Prices assume a vehicle in normal everyday condition. These charges apply <b>only if the condition is there</b>, and I'll always show you photos and confirm by text before starting. You can say no and I'll skip it.</p>
+    <table class="pol-table">
+      <thead><tr><th>Condition</th><th>Charge</th></tr></thead>
+      <tbody>
+        <tr><td>Pet hair, light or moderate</td><td>$40</td></tr>
+        <tr><td>Pet hair, heavy</td><td>$70</td></tr>
+        <tr><td>Excess trash (more than one plastic grocery bag)</td><td>$35</td></tr>
+        <tr><td>Heavy stain treatment (a few heavy stains)</td><td>$85</td></tr>
+        <tr><td>Heavy tar or tree sap (whole vehicle)</td><td>$40</td></tr>
+        <tr><td>Light water spots (glass and paint)</td><td>$50</td></tr>
+        <tr><td>Odor treatment (basic)</td><td>$60</td></tr>
+        <tr><td>Mold or mildew cleanup</td><td><span class="tag-quote">Quoted on the job</span><br>from $100</td></tr>
+        <tr><td>Biohazard cleanup (vomit, bodily fluids)</td><td><span class="tag-quote">Quoted on the job</span><br>from $175</td></tr>
+        <tr><td>Heavy smoke odor</td><td><span class="tag-quote">Quoted on the job</span></td></tr>
+        <tr><td>Heavily stained interior</td><td><span class="tag-quote">Quoted on the job</span></td></tr>
+        <tr><td>Water spots etched into the paint</td><td><span class="tag-quote">Quoted on the job</span></td></tr>
+      </tbody>
+    </table>
+    <h3>If the car isn't as described</h3>
+    <p>If I arrive and find something that wasn't mentioned, like mold or a biohazard, or the vehicle is far worse than described, I'll stop and send you photos and a price. If you'd rather not go ahead, the visit ends and the $40 deposit is kept to cover my travel and time. I may decline some hazards, such as needles, and refer you to a specialist.</p>
+  </section>
+
+  <section class="pol-sec" id="weather">
+    <h2>Weather</h2>
+    <ul>
+      <li>If there's a <b>50% or higher chance of rain</b>, lightning, or near-freezing temperatures, I'll text you the evening before and move your appointment for free. Your deposit carries over, or I'll refund it if you'd rather not rebook. Interior-only details can usually still go ahead.</li>
+      <li>Paint correction and ceramic coatings are rescheduled on windy days to keep dust out of the finish.</li>
+      <li>If rain interrupts the exterior, I'll come back to finish it for free or take it off your bill, whichever you choose.</li>
+      <li>Rain, dust or sprinklers after I leave aren't covered by the re-do guarantee.</li>
+    </ul>
+  </section>
+
+  <section class="pol-sec" id="travel">
+    <h2>Travel fee</h2>
+    <p>Distance is measured from Mansfield, TX, and the fee is shown on your quote before you book.</p>
+    <table class="pol-table">
+      <thead><tr><th>Distance</th><th>Fee</th></tr></thead>
+      <tbody>
+        <tr><td>Up to 15 miles</td><td>$0</td></tr>
+        <tr><td>15 to 30 miles</td><td>$20</td></tr>
+        <tr><td>More than 30 miles</td><td>$35</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="pol-sec" id="pay">
+    <h2>Payment &amp; refunds</h2>
+    <div class="pol-key"><p><b>The balance is due when the job is done, before I leave.</b> If we spot anything during the final walkthrough, I fix it first.</p></div>
+    <div class="pol-pay">
+      <div><h3>Card or Apple Pay</h3><p>Deposit: <a href="https://square.link/u/APwyrqlN" target="_blank" rel="noopener">secure deposit link</a>. Balance: tap-to-pay at the vehicle or an invoice link.</p></div>
+      <div><h3>Zelle</h3><p><b>(682) 262-6169</b>, shows as Ezequiel Munoz. <a href="https://enroll.zellepay.com/qr-codes?data=eyJuYW1lIjoiRVpFUVVJRUwiLCJhY3Rpb24iOiJwYXltZW50IiwidG9rZW4iOiI2ODIyNjI2MTY5In0=" target="_blank" rel="noopener">Open Zelle</a></p></div>
+      <div><h3>Cash App</h3><p><a href="https://cash.app/$zeke1506" target="_blank" rel="noopener"><b>$zeke1506</b></a></p></div>
+      <div><h3>PayPal</h3><p><a href="https://www.paypal.com/qrcodes/p2pqrc/8K5LTXPHZWB7Y" target="_blank" rel="noopener">Pay with PayPal</a></p></div>
+    </div>
+    <ul style="margin-top:16px">
+      <li>After paying by Zelle, Cash App or PayPal, text a screenshot to <a href="sms:+16822626169">(682) 262-6169</a> so I can confirm it.</li>
+      <li><b>Refunds</b> are sent within 2 business days, back through the same app or card you paid with.</li>
+      <li>If a payment is declined or reversed, the balance is still due and I'll send a new payment link. Customers with an unpaid balance prepay future bookings.</li>
+      <li>Problem with a charge? Please contact me first and I'll make it right. This never limits your right to dispute a charge with your bank.</li>
+    </ul>
+  </section>
+
+  <section class="pol-sec" id="guarantee">
+    <h2>48-hour re-do guarantee</h2>
+    <div class="pol-key"><p><b>Missed a spot?</b> Text me photos within 48 hours of your detail and I'll come back and re-do that area for free, within 7 days.</p></div>
+    <ul>
+      <li>It covers things like missed areas, leftover product, streaky glass or a package item that was skipped.</li>
+      <li>It doesn't cover limits I pointed out before starting (for example, a permanent stain or a deep scratch), or changes after I leave like new dirt, weather, or another wash.</li>
+      <li>If a re-do can't fix it, I'll refund that part of the service.</li>
+      <li>The 48-hour window applies only to the free re-do. It isn't a deadline for any other concern, and it doesn't limit your rights.</li>
+    </ul>
+  </section>
+
+  <section class="pol-sec" id="condition">
+    <h2>Vehicle condition &amp; damage</h2>
+    <ul>
+      <li><b>Before I start,</b> we walk around the vehicle together and I photograph its condition. If you can't be there, I'll text you the photos before starting.</li>
+      <li><b>Existing damage</b> (scratches, swirls, chips, dents, cracked glass, peeling clear coat, loose trim, worn interiors) isn't caused by detailing, and cleaning can make it easier to see. Parts that are already loose or failing may come off during careful cleaning; I'll point them out first.</li>
+      <li><b>Some results have limits:</b> old or dye stains, smoke and pet odors, embedded pet hair, and scratches or etching in the paint may improve but not fully disappear. I'll tell you what to expect before I start.</li>
+      <li><b>If I damage something, I'll make it right:</b> I'll repair it, pay a qualified shop to fix it, or reimburse a reasonable repair estimate. Please let me know as soon as you notice, and don't have it repaired before I can look at it unless it's unsafe to drive.</li>
+      <li>For everyone's safety, I may pause or stop work for lightning, aggressive animals, hazardous materials, or threatening or harassing behavior. Completed work is still due.</li>
+    </ul>
+  </section>
+
+  <section class="pol-sec" id="photos">
+    <h2>Photos &amp; privacy</h2>
+    <ul>
+      <li>I take before-and-after photos of every vehicle to document its condition and my work.</li>
+      <li>I only post photos online if you tick the photo permission box when you book. License plates, faces and house numbers are always hidden, and you can ask me to take a post down at any time.</li>
+      <li>Your contact and vehicle details are used only to book, service and bill your detail. I never sell your information. Card payments are processed by Square; I never store your card number.</li>
+    </ul>
+  </section>
+
+  <section class="pol-sec" id="referral">
+    <h2>Referral reward</h2>
+    <p>Get <b>$15 off your next detail</b> for every friend you refer who books and completes a detail. Credit has no cash value and is never tied to leaving a review.</p>
+  </section>
+
+  <section class="pol-sec" id="rights">
+    <h2>Your rights &amp; questions</h2>
+    <ul>
+      <li>Nothing in these policies limits any right you have under Texas law, including the Texas Deceptive Trade Practices&ndash;Consumer Protection Act.</li>
+      <li>You're always free to share honest reviews of your experience.</li>
+      <li>Questions or concerns? Call or text <a href="tel:+16822626169">(682) 262-6169</a> or email <a href="mailto:diamondrevivaldetailing@gmail.com">diamondrevivaldetailing@gmail.com</a>.</li>
+    </ul>
+  </section>
+
+  <div class="pol-cta">
+    <a href="/#book" class="btn btn-primary">Book Your Detail</a>
+    <a href="/#quote" class="btn btn-ghost">Get Instant Quote</a>
+  </div>
+
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="/" class="brand">
+          <svg class="mark" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+            <path d="M50 4 96 38 50 96 4 38Z" stroke="url(#g)" stroke-width="4"/>
+            <path d="M28 38h44L50 96ZM50 4 28 38M50 4 72 38M4 38h24M72 38h24M50 4 50 38" stroke="url(#g)" stroke-width="2.5" opacity=".75"/>
+          </svg>
+          <span>Diamond <b>Revival</b></span>
+        </a>
+        <p>Premium mobile detailing serving Fort Worth and surrounding Tarrant County. Bringing every vehicle back to life — right at your door.</p>
+        <div class="foot-social">
+          <a href="https://www.instagram.com/diamondrevivaldetailing" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg></a>
+          <a href="https://www.tiktok.com/@diamondrevivaldetailer" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>Services</h4>
+        <a href="/#services">Exterior Detailing</a>
+        <a href="/#services">Interior Detailing</a>
+        <a href="/#pricing">Full Detail Packages</a>
+        <a href="protection.html">Ceramic Coating &amp; Paint Correction</a>
+        <a href="/#memberships">Memberships</a>
+        <a href="fleet.html">Fleet &amp; Dealership Detailing</a>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <a href="/#quote">Instant Quote</a>
+        <a href="/#gallery">Before &amp; After</a>
+        <a href="/#reviews">Reviews</a>
+        <a href="/#book">Book Now</a>
+        <a href="policies.html">Booking Policies</a>
+        <a href="tel:+16822626169">Call (682) 262-6169</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; <span id="yr"></span> Diamond Revival Mobile Detailing. All rights reserved.</span>
+      <span>Fort Worth, TX &bull; Locally Owned</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floats">
+  <a class="fab call" href="tel:+16822626169" aria-label="Call now"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></a>
+  <a class="fab text" href="sms:+16822626169" aria-label="Text us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg></a>
+</div>
+<div class="sticky-book">
+  <a href="tel:+16822626169" class="btn btn-ghost">Call</a>
+  <a href="/#book" class="btn btn-primary">Book Now</a>
+</div>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+const hdr=document.getElementById('hdr');
+addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>30));
+const menuBtn=document.getElementById('menuBtn'),mob=document.getElementById('mobileMenu');
+menuBtn.addEventListener('click',()=>{const o=mob.classList.toggle('open');menuBtn.setAttribute('aria-expanded',o)});
+mob.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mob.classList.remove('open');menuBtn.setAttribute('aria-expanded',false)}));
+const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

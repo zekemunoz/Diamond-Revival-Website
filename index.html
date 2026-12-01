@@ -329,6 +329,8 @@ header.scrolled{background:rgba(7,14,26,.82);backdrop-filter:blur(16px);border-b
 .form-card input:focus,.form-card select:focus,.form-card textarea:focus{outline:none;border-color:var(--ice)}
 .form-card .row{display:grid;gap:0 14px;grid-template-columns:1fr 1fr}
 .form-card option{background:var(--navy)}
+.form-card .check-line{display:flex;gap:10px;align-items:flex-start;font-family:'Inter',sans-serif;font-weight:400;font-size:.86rem;color:var(--silver);margin:2px 0 14px}
+.form-card .check-line input{width:18px;height:18px;padding:0;margin:2px 0 0;flex:none;accent-color:#7FD4F0}
 .form-msg{display:none;padding:14px;border-radius:11px;background:rgba(127,212,240,.12);border:1px solid var(--ice);color:var(--white);font-size:.9rem;margin-top:6px}
 /* thank-you takeover */
 .thankyou{position:fixed;inset:0;z-index:200;display:none;place-items:center;text-align:center;padding:30px;
@@ -458,6 +460,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
   <a href="#gallery">Results</a>
   <a href="#memberships">Memberships</a>
   <a href="#contact">Contact</a>
+  <a href="policies.html">Policies</a>
   <a href="#quote" class="btn btn-primary">Get Instant Quote</a>
 </nav>
 
@@ -480,7 +483,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
         </a>
       </div>
       <div class="hero-meta">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> 100% Satisfaction Guarantee</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> 48-Hour Free Re-Do Guarantee</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> I Bring The Equipment</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.5S6 9.2 6 13.5a6 6 0 0 0 12 0c0-4.3-6-11-6-11Z"/></svg> You Provide Water &amp; Power</span>
       </div>
@@ -493,7 +496,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
 <div class="trust">
   <div class="wrap">
     <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M12 3v18" transform="rotate(45 12 12)"/><circle cx="12" cy="12" r="9"/></svg> Mobile Service</div>
-    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg> Satisfaction Guaranteed</div>
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg> 48-Hr Re-Do Guarantee</div>
     <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/></svg> Pro Equipment</div>
     <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> Easy Scheduling</div>
   </div>
@@ -683,7 +686,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
         <a href="fleet.html" class="btn btn-ghost">See Fleet Options</a>
       </div>
     </div>
-    <p class="price-note">Prices may vary with vehicle condition and size. Add a $20 travel fee for Arlington and outer areas. Your exact total is confirmed before work starts.<br><b style="color:var(--platinum)">Every mobile service requires access to your outdoor water spigot and an electrical outlet.</b></p>
+    <p class="price-note">Prices may vary with vehicle condition and size. Travel fee: $20 for addresses 15&ndash;30 miles from Mansfield, $35 for more than 30 miles. Your exact total is confirmed before work starts. <a href="policies.html" style="color:var(--ice)">See booking policies</a>.<br><b style="color:var(--platinum)">Every mobile service requires access to your outdoor water spigot and an electrical outlet.</b></p>
   </div>
 </section>
 
@@ -739,8 +742,8 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
           <div class="toggles">
             <div class="toggle" data-add="40"><span class="box"></span> Pet hair (+$40)</div>
             <div class="toggle" data-add="55"><span class="box"></span> Heavy dirt / spills (+$55)</div>
-            <div class="toggle" data-add="60"><span class="box"></span> Heavy stains (+$60)</div>
-            <div class="toggle" data-add="20"><span class="box"></span> Travel/outer area (+$20)</div>
+            <div class="toggle" data-add="85"><span class="box"></span> Heavy stains (+$85)</div>
+            <div class="toggle" data-add="20"><span class="box"></span> Travel 15&ndash;30 mi from Mansfield (+$20)</div>
           </div>
         </div>
       </div>
@@ -937,7 +940,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
     <!-- Update these numbers once you have real figures -->
     <div class="stats reveal">
       <div class="stat"><b>10+</b><span>Cities served across DFW</span></div>
-      <div class="stat"><b>100%</b><span>Satisfaction guarantee</span></div>
+      <div class="stat"><b>48&nbsp;Hr</b><span>Free re-do guarantee</span></div>
       <div class="stat"><b>7&nbsp;Days</b><span>A week availability</span></div>
       <div class="stat"><b>$0</b><span>You travel — we come to you</span></div>
     </div>
@@ -955,14 +958,14 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
     <div class="need-grid">
       <div class="need-card reveal">
         <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.5S6 9.2 6 13.5a6 6 0 0 0 12 0c0-4.3-6-11-6-11Z"/></svg></span>
-        <div><h3>An outdoor water spigot</h3><p>A working faucet close enough to reach the vehicle with a hose.</p></div>
+        <div><h3>An outdoor water spigot</h3><p>A working faucet within 75 feet of where the vehicle is parked.</p></div>
       </div>
       <div class="need-card reveal">
         <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></svg></span>
-        <div><h3>A standard electrical outlet</h3><p>A regular 120V outlet within reach of an extension cord.</p></div>
+        <div><h3>A standard electrical outlet</h3><p>A regular 120V outlet within 30 feet of where the vehicle is parked.</p></div>
       </div>
     </div>
-    <p class="need-note reveal"><b>No water or power, no detail.</b> If you live in an apartment or aren't sure, text me before booking at <a href="sms:+16822626169" style="color:var(--ice)">(682) 262-6169</a> and we'll figure it out.</p>
+    <p class="need-note reveal"><b>No water or power, no detail.</b> If there's no working water or power when I arrive, the visit counts as a no-show and the $40 deposit is kept. If you live in an apartment or aren't sure, text me before booking at <a href="sms:+16822626169" style="color:var(--ice)">(682) 262-6169</a> and we'll figure it out.</p>
   </div>
 </section>
 
@@ -992,7 +995,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
         <div><h3>PayPal</h3><p><a href="https://www.paypal.com/qrcodes/p2pqrc/8K5LTXPHZWB7Y" target="_blank" rel="noopener" style="color:var(--ice)">Pay with PayPal</a></p></div>
       </div>
     </div>
-    <p class="need-note reveal"><b>Need to reschedule?</b> Give at least 48 hours' notice (72 hours for paint correction and ceramic coatings) and your deposit moves to your new date. After you pay, text a screenshot to <a href="sms:+16822626169" style="color:var(--ice)">(682) 262-6169</a> so I can confirm your booking.</p>
+    <p class="need-note reveal"><b>Need to reschedule?</b> Give at least 48 hours' notice (72 hours for paint correction and ceramic coatings) and your deposit moves to your new date. Booking less than 48 hours out? You can still cancel free within 1 hour of booking. <a href="policies.html" style="color:var(--ice)">Read the full policies</a>. After you pay, text a screenshot to <a href="sms:+16822626169" style="color:var(--ice)">(682) 262-6169</a> so I can confirm your booking.</p>
   </div>
 </section>
 
@@ -1039,7 +1042,9 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
         </div>
         <label>Service address</label><input name="address" placeholder="Where should we meet your vehicle?">
         <label>Notes (condition, pet hair, stains, etc.)</label><textarea name="notes" rows="3" placeholder="Tell us about the vehicle..."></textarea>
-        <label class="check-line"><input type="checkbox" name="water_and_power" value="Yes" required> I can provide access to an outdoor water spigot and an electrical outlet at the service address.</label>
+        <label class="check-line"><input type="checkbox" name="water_and_power" value="Yes" required> <span>I can provide access to an outdoor water spigot and an electrical outlet at the service address.</span></label>
+        <label class="check-line"><input type="checkbox" name="agree_policies" value="Yes" required> <span>I've read and agree to the <a href="policies.html" target="_blank" style="color:var(--ice);text-decoration:underline">booking policies</a> (deposit, cancellations, condition charges).</span></label>
+        <label class="check-line"><input type="checkbox" name="photo_permission" value="Yes"> <span>Optional: Diamond Revival may post before-and-after photos of my vehicle (plates, faces and house numbers hidden).</span></label>
         <button type="submit" class="btn btn-primary" style="width:100%">Request Appointment</button>
         <div class="form-msg" id="bookMsg">Got it! Your request is in — I'll text you shortly to confirm your time and price. For the fastest response, call or text <b>(682) 262-6169</b>.</div>
       </form>
@@ -1068,9 +1073,9 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
         <div class="area-map">
           <h4>Service area</h4>
           <div class="area-tags">
-            <span>Fort Worth</span><span>Benbrook</span><span>White Settlement</span><span>Saginaw</span><span>Haltom City</span><span>North Richland Hills</span><span>Keller</span><span>Burleson</span><span>Crowley</span><span>Weatherford</span><span>Aledo</span><span>Arlington*</span>
+            <span>Mansfield</span><span>Fort Worth</span><span>Benbrook</span><span>White Settlement</span><span>Saginaw</span><span>Haltom City</span><span>North Richland Hills</span><span>Keller</span><span>Burleson</span><span>Crowley</span><span>Arlington</span>
           </div>
-          <p style="color:var(--silver-2);font-size:.78rem;margin-top:10px">*Arlington &amp; outer areas may include a $20 travel fee.</p>
+          <p style="color:var(--silver-2);font-size:.78rem;margin-top:10px">Travel fee: $20 for addresses 15&ndash;30 miles from Mansfield, $35 for more than 30 miles.</p>
         </div>
       </div>
     </div>
@@ -1111,6 +1116,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
         <a href="#gallery">Before &amp; After</a>
         <a href="#reviews">Reviews</a>
         <a href="#book">Book Now</a>
+        <a href="policies.html">Booking Policies</a>
         <a href="tel:+16822626169">Call (682) 262-6169</a>
       </div>
     </div>
@@ -1298,15 +1304,16 @@ function botReply(q){
   q=q.toLowerCase();
   let r;
   if(/price|cost|how much|rate|quote/.test(q)) r="Exterior starts at $95, interior at $110, and full details from $210 (sedan). Ceramic coating &amp; paint correction are on the <a href='protection.html' style='color:var(--ice)'>Ceramic Coating</a> page. For an exact number, use the <a href='#quote' style='color:var(--ice)'>Instant Quote</a> tool — it takes about 10 seconds!";
-  else if(/area|location|where|serve|come to|fort worth|keller|arlington|burleson/.test(q)) r="We're fully mobile across Fort Worth, Benbrook, White Settlement, Saginaw, Haltom City, North Richland Hills, Keller, Burleson, Crowley, Weatherford & Aledo. Arlington & outer areas may have a small travel fee.";
+  else if(/area|location|where|serve|come to|fort worth|keller|arlington|burleson/.test(q)) r="We're fully mobile across Fort Worth, Benbrook, White Settlement, Saginaw, Haltom City, North Richland Hills, Keller, Burleson, Crowley, Mansfield & Arlington. Travel fee: $20 for 15&ndash;30 miles from Mansfield, $35 beyond 30 miles.";
   else if(/recommend|which|best|suggest|package/.test(q)) r="If your car just needs a refresh, go with the Interior Refresh ($110) or Quick Shine Exterior ($95). Want the full revival inside and out? The <b>Diamond Revival Full Detail</b> is our top package. Tell me your vehicle and I'll point you right.";
   else if(/book|appoint|schedule|when|available/.test(q)) r="Easy — scroll to <a href='#book' style='color:var(--ice)'>Book Now</a> and pick a date/time, or just call/text <b>(682) 262-6169</b>. I usually confirm same day.";
   else if(/member|monthly|plan|subscri/.test(q)) r="We have monthly plans: Silver $39, Gold $79, and Diamond $129 — recurring maintenance so your ride always looks fresh. See the <a href='#memberships' style='color:var(--ice)'>Memberships</a> section.";
   else if(/fleet|business|commercial|multiple/.test(q)) r="Yes! We handle fleets and multi-vehicle jobs with on-site service and discounts (10% off the 2nd vehicle, 15% off 3+). For businesses and dealerships, see the <a href='fleet.html' style='color:var(--ice)'>Fleet &amp; Dealership</a> page and book a free demo day.";
   else if(/discount|deal|offer|coupon|first/.test(q)) r="New customers pick a free perk: 10% off, free tire shine, free air freshener, or free interior protectant. We also do military/teacher/first-responder (10%) and referral discounts.";
-  else if(/pet|hair|dog|cat/.test(q)) r="Pet hair is no problem — it's a small add-on (+$40) and we get it out. You can include it in your Instant Quote.";
+  else if(/pet|hair|dog|cat/.test(q)) r="Pet hair is no problem — it's an add-on (+$40 for light or moderate, $70 for heavy) and we get it out. You can include it in your Instant Quote.";
   else if(/water|power|electric|outlet|spigot|hose|apartment/.test(q)) r="I bring all the equipment and products, but I need access to your <b>outdoor water spigot</b> and a <b>standard electrical outlet</b>. In an apartment or not sure? Text <b>(682) 262-6169</b> before booking.";
   else if(/ceramic|coat|paint correct|polish|swirl/.test(q)) r="Ceramic coating and paint correction have their own page with packages and pricing: <a href='protection.html' style='color:var(--ice)'>see Ceramic Coating</a>.";
+  else if(/cancel|resched|deposit|refund|polic|guarantee|re-do|redo|rain|weather|no.show/.test(q)) r="A $40 deposit holds your spot and goes toward your total. Cancel or reschedule free with 48 hours' notice (72 for paint correction &amp; coatings). Missed something? Tell me within 48 hours for a free re-do. Full details: <a href='policies.html' style='color:var(--ice)'>Booking Policies</a>.";
   else if(/hi|hello|hey|yo/.test(q)) r="Hey there! 👋 Ask me about pricing, packages, areas, or booking.";
   else r="Great question! For specifics, call or text <b>(682) 262-6169</b>, or build a price with the <a href='#quote' style='color:var(--ice)'>Instant Quote</a> tool. Want pricing, areas, or help picking a package?";
   setTimeout(()=>addBubble(r,'bot'),350);
