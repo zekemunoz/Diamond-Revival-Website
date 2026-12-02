@@ -743,7 +743,8 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
             <div class="toggle" data-add="40"><span class="box"></span> Pet hair (+$40)</div>
             <div class="toggle" data-add="55"><span class="box"></span> Heavy dirt / spills (+$55)</div>
             <div class="toggle" data-add="85"><span class="box"></span> Heavy stains (+$85)</div>
-            <div class="toggle" data-add="20"><span class="box"></span> Travel 15&ndash;30 mi from Mansfield (+$20)</div>
+            <div class="toggle" data-add="20" data-group="travel"><span class="box"></span> Travel 15&ndash;30 mi from Mansfield (+$20)</div>
+            <div class="toggle" data-add="35" data-group="travel"><span class="box"></span> Travel 30+ mi from Mansfield (+$35)</div>
           </div>
         </div>
       </div>
@@ -941,7 +942,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
     <div class="stats reveal">
       <div class="stat"><b>10+</b><span>Cities served across DFW</span></div>
       <div class="stat"><b>48&nbsp;Hr</b><span>Free re-do guarantee</span></div>
-      <div class="stat"><b>7&nbsp;Days</b><span>A week availability</span></div>
+      <div class="stat"><b>6&nbsp;Days</b><span>Mon&ndash;Sat, Sun by appt.</span></div>
       <div class="stat"><b>$0</b><span>You travel — we come to you</span></div>
     </div>
   </div>
@@ -1238,6 +1239,7 @@ document.querySelectorAll('.chips').forEach(group=>{
 });
 document.querySelectorAll('.toggle').forEach(t=>t.addEventListener('click',()=>{
   t.classList.toggle('sel');
+  if(t.dataset.group&&t.classList.contains('sel')) document.querySelectorAll('.toggle[data-group="'+t.dataset.group+'"]').forEach(o=>{if(o!==t)o.classList.remove('sel')});
   state.adds=0;state.addNames=[];
   document.querySelectorAll('.toggle.sel').forEach(s=>{
     state.adds+=+s.dataset.add;
