@@ -877,7 +877,7 @@ footer{background:var(--abyss);border-top:1px solid var(--line);padding:54px 0 3
     </div>
     <div class="fleet-card glint reveal">
       <h3 style="font-family:'Sora';font-weight:600;font-size:1.2rem;margin-bottom:6px">Multi-vehicle savings</h3>
-      <p style="color:var(--silver);font-size:.92rem;margin-bottom:18px">Discounts stack the more you book.</p>
+      <p style="color:var(--silver);font-size:.92rem;margin-bottom:18px">For personal vehicles booked together. Fleet accounts get plan pricing instead.</p>
       <div style="display:flex;flex-direction:column;gap:12px">
         <div style="display:flex;justify-content:space-between;padding:14px 16px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:12px"><span>2 vehicles</span><b style="color:var(--ice)">10% off 2nd</b></div>
         <div style="display:flex;justify-content:space-between;padding:14px 16px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:12px"><span>3+ vehicles</span><b style="color:var(--ice)">15% off all</b></div>
@@ -1310,7 +1310,7 @@ function botReply(q){
   else if(/recommend|which|best|suggest|package/.test(q)) r="If your car just needs a refresh, go with the Interior Refresh ($110) or Quick Shine Exterior ($95). Want the full revival inside and out? The <b>Diamond Revival Full Detail</b> is our top package. Tell me your vehicle and I'll point you right.";
   else if(/book|appoint|schedule|when|available/.test(q)) r="Easy — scroll to <a href='#book' style='color:var(--ice)'>Book Now</a> and pick a date/time, or just call/text <b>(682) 262-6169</b>. I usually confirm same day.";
   else if(/member|monthly|plan|subscri/.test(q)) r="We have monthly plans: Silver $39, Gold $79, and Diamond $129 — recurring maintenance so your ride always looks fresh. See the <a href='#memberships' style='color:var(--ice)'>Memberships</a> section.";
-  else if(/fleet|business|commercial|multiple/.test(q)) r="Yes! We handle fleets and multi-vehicle jobs with on-site service and discounts (10% off the 2nd vehicle, 15% off 3+). For businesses and dealerships, see the <a href='fleet.html' style='color:var(--ice)'>Fleet &amp; Dealership</a> page and book a free demo day.";
+  else if(/fleet|business|commercial|multiple/.test(q)) r="Yes! Businesses and dealerships get on-site service at one per-vehicle rate, with 6- and 12-month plans that save 5&ndash;10%. Start with a free demo day on the <a href='fleet.html' style='color:var(--ice)'>Fleet &amp; Dealership</a> page. Booking a few personal cars together? That's 10% off the 2nd vehicle or 15% off 3+.";
   else if(/discount|deal|offer|coupon|first/.test(q)) r="New customers pick a free perk: 10% off, free tire shine, free air freshener, or free interior protectant. We also do military/teacher/first-responder (10%) and referral discounts.";
   else if(/pet|hair|dog|cat/.test(q)) r="Pet hair is no problem — it's an add-on (+$40 for light or moderate, $70 for heavy) and we get it out. You can include it in your Instant Quote.";
   else if(/water|power|electric|outlet|spigot|hose|apartment/.test(q)) r="I bring all the equipment and products, but I need access to your <b>outdoor water spigot</b> and a <b>standard electrical outlet</b>. In an apartment or not sure? Text <b>(682) 262-6169</b> before booking.";
